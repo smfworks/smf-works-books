@@ -163,3 +163,30 @@ A warm, plain-English path from "I've never written code" to an app on the App S
 ### Disclaimer
 
 A free gift to the community from SMF Works. Independent and unofficial. Not affiliated with, or endorsed by, Apple, Anthropic, OpenAI, Google, Nous Research, the OpenClaw Foundation, the makers of Grok Bot, Hacking with Swift, Stanford or Kodeco. Product names belong to their owners.
+
+## Open for Agents
+
+![Open for Agents cover](books/open-for-agents/cover.jpg)
+
+**Open for Agents**  
+AEO, GEO, A2A and the Agentic Commerce Stack from Beginner to Mastery
+
+By Michael Gannotti  
+Published by SMF Works  
+First edition, December 2026
+
+Open the doors you mean to open, and prove what's behind them.
+
+A warm, practical guide to getting your business found, quoted and worked with by AI answer engines and agents, written as a free gift. Michael Gannotti starts from what changed when answers replaced links, then works up the stack: letting the right crawlers in (robots.txt, published IP lists and user-triggered fetchers), what the GEO research says gets a source quoted, structured data and entity consistency, MCP inside and A2A between agents, building and securing a real Agent Card and A2A server in Python, the agentic payment protocols (AP2, ACP, UCP and x402), the personal agents people actually use, and how to measure all of it with small numbers honestly. Every listing ran on his test machine in December 2026, every claim is sourced or marked UNVERIFIED, and the two businesses in the examples, PeakForge Roofing and ForgeMetal Supply, are made up.
+
+~5 hours · 261 pages
+
+### Downloads
+
+- [PDF](books/open-for-agents/open-for-agents.pdf)
+- [EPUB](books/open-for-agents/open-for-agents.epub)
+- [Markdown](books/open-for-agents/open-for-agents.md)
+
+### Disclaimer
+
+A free gift to the community. Independent and unofficial. Not affiliated with, or endorsed by, any company, project or standards body whose products or specifications are named in these pages. All marks belong to their owners.
