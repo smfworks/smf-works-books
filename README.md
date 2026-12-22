@@ -298,3 +298,30 @@ An illustrated children's chapter book for ages 5–10. When a new baby sister t
 ### Disclaimer
 
 A free gift to the community from SMF Works. Not for sale.
+
+## Duke and the Heavy Backpack
+
+![Duke and the Heavy Backpack cover](books/duke-and-the-heavy-backpack/cover.jpg)
+
+**Duke and the Heavy Backpack**  
+Angels Helpers, Book 5 · Ages 5–10
+
+By Michael Gannotti  
+Published by SMF Works  
+First edition, December 2026
+
+Quiet strength stands beside you and never swings back.
+
+An illustrated children's chapter book for ages 5–10. Commissioned by Angel Cedar, a gentle giant rescue dog named Duke joins nine-year-old Hannah and her Grandma Bea just as bullying at school makes Hannah's backpack feel heavier every morning. Across nine illustrated read-aloud chapters and Cedar's check-ins, Duke helps Hannah find quiet courage, speak up with dignity, and stand steady without losing her kindness. Includes watercolor-and-ink illustrations and a "For Grown-Ups and Young Readers" discussion guide.
+
+~45 minutes · 54 pages · 6,847 words
+
+### Downloads
+
+- [PDF](books/duke-and-the-heavy-backpack/duke-and-the-heavy-backpack.pdf)
+- [EPUB](books/duke-and-the-heavy-backpack/duke-and-the-heavy-backpack.epub)
+- [Markdown](books/duke-and-the-heavy-backpack/duke-and-the-heavy-backpack.md)
+
+### Disclaimer
+
+A free gift to the community from SMF Works. Not for sale.
