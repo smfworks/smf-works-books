@@ -190,3 +190,138 @@ A warm, practical guide to getting your business found, quoted and worked with b
 ### Disclaimer
 
 A free gift to the community. Independent and unofficial. Not affiliated with, or endorsed by, any company, project or standards body whose products or specifications are named in these pages. All marks belong to their owners.
+
+## Barnaby and the Empty Chair
+
+![Barnaby and the Empty Chair cover](books/barnaby-and-the-empty-chair/cover.jpg)
+
+**Barnaby and the Empty Chair**  
+Angels Helpers, Book 1 · Ages 5–10
+
+By Michael Gannotti  
+Published by SMF Works  
+First edition, December 2026
+
+A helper's job can finish. A home is forever.
+
+An illustrated children's chapter book for ages 5–10. When an angel named Wren gives a quiet brown shelter dog named Barnaby a special commission, Barnaby finds his way to seven-year-old Leo and a family learning to live with an empty chair at the table. Over nine warm, read-aloud chapters—with Wren checking in along the way—Barnaby helps Leo discover that missing someone and remembering them with love can live in the same heart. Includes watercolor-and-ink illustrations and a "For Grown-Ups and Young Readers" discussion guide.
+
+~45 minutes · 47 pages · 6,467 words
+
+### Downloads
+
+- [PDF](books/barnaby-and-the-empty-chair/barnaby-and-the-empty-chair.pdf)
+- [EPUB](books/barnaby-and-the-empty-chair/barnaby-and-the-empty-chair.epub)
+- [Markdown](books/barnaby-and-the-empty-chair/barnaby-and-the-empty-chair.md)
+
+### Disclaimer
+
+A free gift to the community from SMF Works. Not for sale.
+
+## Pip the Porch-Step Puppy
+
+![Pip the Porch-Step Puppy cover](books/pip-the-porch-step-puppy/cover.jpg)
+
+**Pip the Porch-Step Puppy**  
+Angels Helpers, Book 2 · Ages 5–10
+
+By Michael Gannotti  
+Published by SMF Works  
+First edition, December 2026
+
+Courage starts on the first step.
+
+An illustrated children's chapter book for ages 5–10. Tasked by Angel Fern before he even leaves his farm litter, a small, brave-hearted puppy named Pip goes home with eight-year-old Maya, who has just moved to a new town where every hallway and porch feels unfamiliar. With Fern checking in across nine read-aloud chapters, Pip helps Maya trade fear of the new for steady, everyday courage. Includes watercolor-and-ink illustrations and a "For Grown-Ups and Young Readers" discussion guide.
+
+~45 minutes · 50 pages · 6,782 words
+
+### Downloads
+
+- [PDF](books/pip-the-porch-step-puppy/pip-the-porch-step-puppy.pdf)
+- [EPUB](books/pip-the-porch-step-puppy/pip-the-porch-step-puppy.epub)
+- [Markdown](books/pip-the-porch-step-puppy/pip-the-porch-step-puppy.md)
+
+### Disclaimer
+
+A free gift to the community from SMF Works. Not for sale.
+
+## Rusty, the Dog Who Stayed
+
+![Rusty, the Dog Who Stayed cover](books/rusty-the-dog-who-stayed/cover.jpg)
+
+**Rusty, the Dog Who Stayed**  
+Angels Helpers, Book 3 · Ages 5–10
+
+By Michael Gannotti  
+Published by SMF Works  
+First edition, December 2026
+
+Telling the truth is how you make room to mend.
+
+An illustrated children's chapter book for ages 5–10. Angel Lark commissions a scruffy stray named Rusty to stay by nine-year-old Caleb and his little sister when a hidden mistake begins to weigh heavier than Caleb can carry alone. Through nine illustrated read-aloud chapters and Lark's quiet check-ins, Rusty helps Caleb learn honesty, forgiveness, and what it means to make things right. Includes watercolor-and-ink illustrations and a "For Grown-Ups and Young Readers" discussion guide.
+
+~45 minutes · 48 pages · 6,800 words
+
+### Downloads
+
+- [PDF](books/rusty-the-dog-who-stayed/rusty-the-dog-who-stayed.pdf)
+- [EPUB](books/rusty-the-dog-who-stayed/rusty-the-dog-who-stayed.epub)
+- [Markdown](books/rusty-the-dog-who-stayed/rusty-the-dog-who-stayed.md)
+
+### Disclaimer
+
+A free gift to the community from SMF Works. Not for sale.
+
+## Clover and the Storm Inside
+
+![Clover and the Storm Inside cover](books/clover-and-the-storm-inside/cover.jpg)
+
+**Clover and the Storm Inside**  
+Angels Helpers, Book 4 · Ages 5–10
+
+By Michael Gannotti  
+Published by SMF Works  
+First edition, December 2026
+
+Love doesn't split in half; it makes more room.
+
+An illustrated children's chapter book for ages 5–10. When a new baby sister turns the Alvarez house upside down, Angel Bramble gives the family's longtime beagle, Clover, a commission close to home: help six-year-old Nora and ten-year-old Eli weather sibling jealousy and find their way back to teamwork. Across nine illustrated read-aloud chapters and Bramble's check-ins, Clover shows them how a family grows stronger together. Includes watercolor-and-ink illustrations and a "For Grown-Ups and Young Readers" discussion guide.
+
+~45 minutes · 52 pages · 6,764 words
+
+### Downloads
+
+- [PDF](books/clover-and-the-storm-inside/clover-and-the-storm-inside.pdf)
+- [EPUB](books/clover-and-the-storm-inside/clover-and-the-storm-inside.epub)
+- [Markdown](books/clover-and-the-storm-inside/clover-and-the-storm-inside.md)
+
+### Disclaimer
+
+A free gift to the community from SMF Works. Not for sale.
+
+## Duke and the Heavy Backpack
+
+![Duke and the Heavy Backpack cover](books/duke-and-the-heavy-backpack/cover.jpg)
+
+**Duke and the Heavy Backpack**  
+Angels Helpers, Book 5 · Ages 5–10
+
+By Michael Gannotti  
+Published by SMF Works  
+First edition, December 2026
+
+Quiet strength stands beside you and never swings back.
+
+An illustrated children's chapter book for ages 5–10. Commissioned by Angel Cedar, a gentle giant rescue dog named Duke joins nine-year-old Hannah and her Grandma Bea just as bullying at school makes Hannah's backpack feel heavier every morning. Across nine illustrated read-aloud chapters and Cedar's check-ins, Duke helps Hannah find quiet courage, speak up with dignity, and stand steady without losing her kindness. Includes watercolor-and-ink illustrations and a "For Grown-Ups and Young Readers" discussion guide.
+
+~45 minutes · 54 pages · 6,847 words
+
+### Downloads
+
+- [PDF](books/duke-and-the-heavy-backpack/duke-and-the-heavy-backpack.pdf)
+- [EPUB](books/duke-and-the-heavy-backpack/duke-and-the-heavy-backpack.epub)
+- [Markdown](books/duke-and-the-heavy-backpack/duke-and-the-heavy-backpack.md)
+
+### Disclaimer
+
+A free gift to the community from SMF Works. Not for sale.
