@@ -25,7 +25,7 @@ A Practical Guide to Grok Bot, from Your First Task to a Team That Works While Y
 **Download:** [PDF](books/hand-it-off/hand-it-off.pdf) · [EPUB](books/hand-it-off/hand-it-off.epub) · [Markdown](books/hand-it-off/hand-it-off.md)
 
 <details>
-<summary>Details & synopsis</summary>
+<summary>Details &amp; synopsis</summary>
 
 By Michael Gannotti  
 Published by SMF Works  
@@ -55,7 +55,7 @@ A Practical Guide to Hermes Agent, from Your First Setup to a Fleet That Learns 
 **Download:** [PDF](books/grow-with-it/grow-with-it.pdf) · [EPUB](books/grow-with-it/grow-with-it.epub) · [Markdown](books/grow-with-it/grow-with-it.md)
 
 <details>
-<summary>Details & synopsis</summary>
+<summary>Details &amp; synopsis</summary>
 
 By Michael Gannotti  
 Published by SMF Works  
@@ -85,7 +85,7 @@ A Practical Guide to OpenClaw, Its Community, and the Skills That Compound
 **Download:** [PDF](books/make-it-yours/make-it-yours.pdf) · [EPUB](books/make-it-yours/make-it-yours.epub) · [Markdown](books/make-it-yours/make-it-yours.md)
 
 <details>
-<summary>Details & synopsis</summary>
+<summary>Details &amp; synopsis</summary>
 
 By Michael Gannotti  
 Published by SMF Works  
@@ -115,7 +115,7 @@ A Practical Guide to Omarchy Linux, Its Community, and the Agent-First Desktop
 **Download:** [PDF](books/run-with-it/run-with-it.pdf) · [EPUB](books/run-with-it/run-with-it.epub) · [Markdown](books/run-with-it/run-with-it.md)
 
 <details>
-<summary>Details & synopsis</summary>
+<summary>Details &amp; synopsis</summary>
 
 By Michael Gannotti  
 Published by SMF Works  
@@ -145,7 +145,7 @@ A Practical Guide to LLM Wikis, Second Brains, and AI Agents That Grow With You
 **Download:** [PDF](books/the-vault-is-the-agent/the-vault-is-the-agent.pdf) · [EPUB](books/the-vault-is-the-agent/the-vault-is-the-agent.epub) · [Markdown](books/the-vault-is-the-agent/the-vault-is-the-agent.md)
 
 <details>
-<summary>Details & synopsis</summary>
+<summary>Details &amp; synopsis</summary>
 
 By Michael Gannotti  
 Published by SMF Works  
@@ -175,7 +175,7 @@ iOS Development from Beginner to Mastery
 **Download:** [PDF](books/ship-it/ship-it.pdf) · [EPUB](books/ship-it/ship-it.epub) · [Markdown](books/ship-it/ship-it.md)
 
 <details>
-<summary>Details & synopsis</summary>
+<summary>Details &amp; synopsis</summary>
 
 By Michael Gannotti  
 Published by SMF Works  
@@ -205,7 +205,7 @@ AEO, GEO, A2A and the Agentic Commerce Stack from Beginner to Mastery
 **Download:** [PDF](books/open-for-agents/open-for-agents.pdf) · [EPUB](books/open-for-agents/open-for-agents.epub) · [Markdown](books/open-for-agents/open-for-agents.md)
 
 <details>
-<summary>Details & synopsis</summary>
+<summary>Details &amp; synopsis</summary>
 
 By Michael Gannotti  
 Published by SMF Works  
@@ -242,7 +242,7 @@ Angels Helpers, Book 1 · Ages 5–10
 **Download:** [PDF](books/barnaby-and-the-empty-chair/barnaby-and-the-empty-chair.pdf) · [EPUB](books/barnaby-and-the-empty-chair/barnaby-and-the-empty-chair.epub) · [Markdown](books/barnaby-and-the-empty-chair/barnaby-and-the-empty-chair.md)
 
 <details>
-<summary>Details & synopsis</summary>
+<summary>Details &amp; synopsis</summary>
 
 By Michael Gannotti  
 Published by SMF Works  
@@ -272,7 +272,7 @@ Angels Helpers, Book 2 · Ages 5–10
 **Download:** [PDF](books/pip-the-porch-step-puppy/pip-the-porch-step-puppy.pdf) · [EPUB](books/pip-the-porch-step-puppy/pip-the-porch-step-puppy.epub) · [Markdown](books/pip-the-porch-step-puppy/pip-the-porch-step-puppy.md)
 
 <details>
-<summary>Details & synopsis</summary>
+<summary>Details &amp; synopsis</summary>
 
 By Michael Gannotti  
 Published by SMF Works  
@@ -302,7 +302,7 @@ Angels Helpers, Book 3 · Ages 5–10
 **Download:** [PDF](books/rusty-the-dog-who-stayed/rusty-the-dog-who-stayed.pdf) · [EPUB](books/rusty-the-dog-who-stayed/rusty-the-dog-who-stayed.epub) · [Markdown](books/rusty-the-dog-who-stayed/rusty-the-dog-who-stayed.md)
 
 <details>
-<summary>Details & synopsis</summary>
+<summary>Details &amp; synopsis</summary>
 
 By Michael Gannotti  
 Published by SMF Works  
@@ -332,7 +332,7 @@ Angels Helpers, Book 4 · Ages 5–10
 **Download:** [PDF](books/clover-and-the-storm-inside/clover-and-the-storm-inside.pdf) · [EPUB](books/clover-and-the-storm-inside/clover-and-the-storm-inside.epub) · [Markdown](books/clover-and-the-storm-inside/clover-and-the-storm-inside.md)
 
 <details>
-<summary>Details & synopsis</summary>
+<summary>Details &amp; synopsis</summary>
 
 By Michael Gannotti  
 Published by SMF Works  
@@ -362,7 +362,7 @@ Angels Helpers, Book 5 · Ages 5–10
 **Download:** [PDF](books/duke-and-the-heavy-backpack/duke-and-the-heavy-backpack.pdf) · [EPUB](books/duke-and-the-heavy-backpack/duke-and-the-heavy-backpack.epub) · [Markdown](books/duke-and-the-heavy-backpack/duke-and-the-heavy-backpack.md)
 
 <details>
-<summary>Details & synopsis</summary>
+<summary>Details &amp; synopsis</summary>
 
 By Michael Gannotti  
 Published by SMF Works  
@@ -399,7 +399,7 @@ SMF Works Young Readers Classics, Book 1 · Ages 5–10
 **Download:** [PDF](books/twenty-thousand-leagues-under-the-seas/twenty-thousand-leagues-under-the-seas.pdf) · [EPUB](books/twenty-thousand-leagues-under-the-seas/twenty-thousand-leagues-under-the-seas.epub) · [Markdown](books/twenty-thousand-leagues-under-the-seas/twenty-thousand-leagues-under-the-seas.md)
 
 <details>
-<summary>Details & synopsis</summary>
+<summary>Details &amp; synopsis</summary>
 
 Retold by Michael Gannotti  
 Published by SMF Works  
@@ -429,7 +429,7 @@ SMF Works Young Readers Classics, Book 2 · Ages 5–10
 **Download:** [PDF](books/treasure-island/treasure-island.pdf) · [EPUB](books/treasure-island/treasure-island.epub) · [Markdown](books/treasure-island/treasure-island.md)
 
 <details>
-<summary>Details & synopsis</summary>
+<summary>Details &amp; synopsis</summary>
 
 Retold by Michael Gannotti  
 Published by SMF Works  
@@ -459,7 +459,7 @@ SMF Works Young Readers Classics, Book 3 · Ages 5–10
 **Download:** [PDF](books/moby-dick/moby-dick.pdf) · [EPUB](books/moby-dick/moby-dick.epub) · [Markdown](books/moby-dick/moby-dick.md)
 
 <details>
-<summary>Details & synopsis</summary>
+<summary>Details &amp; synopsis</summary>
 
 Retold by Michael Gannotti  
 Published by SMF Works  
@@ -489,7 +489,7 @@ SMF Works Young Readers Classics, Book 4 · Ages 5–10
 **Download:** [PDF](books/alices-adventures-in-wonderland/alices-adventures-in-wonderland.pdf) · [EPUB](books/alices-adventures-in-wonderland/alices-adventures-in-wonderland.epub) · [Markdown](books/alices-adventures-in-wonderland/alices-adventures-in-wonderland.md)
 
 <details>
-<summary>Details & synopsis</summary>
+<summary>Details &amp; synopsis</summary>
 
 Retold by Michael Gannotti  
 Published by SMF Works  
@@ -519,7 +519,7 @@ SMF Works Young Readers Classics, Book 5 · Ages 5–10
 **Download:** [PDF](books/the-wind-in-the-willows/the-wind-in-the-willows.pdf) · [EPUB](books/the-wind-in-the-willows/the-wind-in-the-willows.epub) · [Markdown](books/the-wind-in-the-willows/the-wind-in-the-willows.md)
 
 <details>
-<summary>Details & synopsis</summary>
+<summary>Details &amp; synopsis</summary>
 
 Retold by Michael Gannotti  
 Published by SMF Works  
@@ -549,7 +549,7 @@ SMF Works Young Readers Classics, Book 6 · Ages 5–10
 **Download:** [PDF](books/the-adventures-of-sherlock-holmes/the-adventures-of-sherlock-holmes.pdf) · [EPUB](books/the-adventures-of-sherlock-holmes/the-adventures-of-sherlock-holmes.epub) · [Markdown](books/the-adventures-of-sherlock-holmes/the-adventures-of-sherlock-holmes.md)
 
 <details>
-<summary>Details & synopsis</summary>
+<summary>Details &amp; synopsis</summary>
 
 Retold by Michael Gannotti  
 Published by SMF Works  
@@ -579,7 +579,7 @@ SMF Works Young Readers Classics, Book 7 · Ages 5–10
 **Download:** [PDF](books/the-secret-garden/the-secret-garden.pdf) · [EPUB](books/the-secret-garden/the-secret-garden.epub) · [Markdown](books/the-secret-garden/the-secret-garden.md)
 
 <details>
-<summary>Details & synopsis</summary>
+<summary>Details &amp; synopsis</summary>
 
 Retold by Michael Gannotti  
 Published by SMF Works  
@@ -609,7 +609,7 @@ SMF Works Young Readers Classics, Book 8 · Ages 5–10
 **Download:** [PDF](books/the-odyssey/the-odyssey.pdf) · [EPUB](books/the-odyssey/the-odyssey.epub) · [Markdown](books/the-odyssey/the-odyssey.md)
 
 <details>
-<summary>Details & synopsis</summary>
+<summary>Details &amp; synopsis</summary>
 
 Retold by Michael Gannotti  
 Published by SMF Works  
@@ -639,7 +639,7 @@ SMF Works Young Readers Classics, Book 9 · Ages 5–10
 **Download:** [PDF](books/heidi/heidi.pdf) · [EPUB](books/heidi/heidi.epub) · [Markdown](books/heidi/heidi.md)
 
 <details>
-<summary>Details & synopsis</summary>
+<summary>Details &amp; synopsis</summary>
 
 Retold by Michael Gannotti  
 Published by SMF Works  
@@ -669,7 +669,7 @@ SMF Works Young Readers Classics, Book 10 · Ages 5–10
 **Download:** [PDF](books/the-merry-adventures-of-robin-hood/the-merry-adventures-of-robin-hood.pdf) · [EPUB](books/the-merry-adventures-of-robin-hood/the-merry-adventures-of-robin-hood.epub) · [Markdown](books/the-merry-adventures-of-robin-hood/the-merry-adventures-of-robin-hood.md)
 
 <details>
-<summary>Details & synopsis</summary>
+<summary>Details &amp; synopsis</summary>
 
 Retold by Michael Gannotti  
 Published by SMF Works  
@@ -711,7 +711,7 @@ Put the files in `books/<slug>/` (`cover.jpg`, `<slug>.pdf`, `<slug>.epub`, `<sl
 **Download:** [PDF](books/<slug>/<slug>.pdf) · [EPUB](books/<slug>/<slug>.epub) · [Markdown](books/<slug>/<slug>.md)
 
 <details>
-<summary>Details & synopsis</summary>
+<summary>Details &amp; synopsis</summary>
 
 <Author or reteller>  
 Published by SMF Works  
