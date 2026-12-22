@@ -325,3 +325,273 @@ An illustrated children's chapter book for ages 5–10. Commissioned by Angel Ce
 ### Disclaimer
 
 A free gift to the community from SMF Works. Not for sale.
+
+## Twenty Thousand Leagues Under the Seas
+
+![Twenty Thousand Leagues Under the Seas cover](books/twenty-thousand-leagues-under-the-seas/cover.jpg)
+
+**Twenty Thousand Leagues Under the Seas**  
+SMF Works Young Readers Classics, Book 1 · Ages 5–10
+
+Retold by Michael Gannotti  
+Published by SMF Works  
+First edition, December 2026
+
+Wonder can take you around the world.
+
+An illustrated 7×9 adaptation for ages 5–10. Professor Pierre Aronnax, his calm assistant Conseil, and the restless harpooner Ned Land set out to hunt a sea monster and find Captain Nemo and the *Nautilus* instead. Across fourteen read-aloud chapters they travel under the oceans, meet giant squid and coral forests, and learn what happens when anger steers a brilliant man's ship. Adapted from Jules Verne's 1870 novel, using the 1873 English translation published by Project Gutenberg (eBook #164). Includes illustrations and a "For Grown-Ups and Young Readers" discussion guide.
+
+97 pages · 14 chapters · 13,297 words · Undersea Science-Fiction Adventure
+
+### Downloads
+
+- [PDF](books/twenty-thousand-leagues-under-the-seas/twenty-thousand-leagues-under-the-seas.pdf)
+- [EPUB](books/twenty-thousand-leagues-under-the-seas/twenty-thousand-leagues-under-the-seas.epub)
+- [Markdown](books/twenty-thousand-leagues-under-the-seas/twenty-thousand-leagues-under-the-seas.md)
+
+### Disclaimer
+
+A free gift to the community from SMF Works. Not for sale. Adapted from Jules Verne's public-domain novel. The retelling text, illustrations, and discussion guide are new for this edition.
+
+## Treasure Island
+
+![Treasure Island cover](books/treasure-island/cover.jpg)
+
+**Treasure Island**  
+SMF Works Young Readers Classics, Book 2 · Ages 5–10
+
+Retold by Michael Gannotti  
+Published by SMF Works  
+First edition, December 2026
+
+Keep your word, even when the map is gold.
+
+An illustrated 7×9 adaptation for ages 5–10. Jim Hawkins finds a treasure map at the Admiral Benbow and sails with Squire Trelawney, Dr. Livesey, and Captain Smollett toward an island of buried gold. Long John Silver is friendly, funny, and not what he seems. Across fourteen read-aloud chapters the story keeps Jim's voice and the whole voyage, from the inn to the cave of gold. Adapted from Robert Louis Stevenson's 1883 novel, using the text published by Project Gutenberg (eBook #120). Includes illustrations and a "For Grown-Ups and Young Readers" discussion guide.
+
+95 pages · 14 chapters · 14,028 words · Classic Pirate Adventure
+
+### Downloads
+
+- [PDF](books/treasure-island/treasure-island.pdf)
+- [EPUB](books/treasure-island/treasure-island.epub)
+- [Markdown](books/treasure-island/treasure-island.md)
+
+### Disclaimer
+
+A free gift to the community from SMF Works. Not for sale. Adapted from Robert Louis Stevenson's public-domain novel. The retelling text, illustrations, and discussion guide are new for this edition.
+
+## Moby-Dick
+
+![Moby-Dick cover](books/moby-dick/cover.jpg)
+
+**Moby-Dick**  
+SMF Works Young Readers Classics, Book 3 · Ages 5–10
+
+Retold by Michael Gannotti  
+Published by SMF Works  
+First edition, December 2026
+
+Never let anger take the wheel.
+
+An illustrated 7×9 adaptation for ages 5–10. Ishmael goes to sea, shares a room at the Spouter-Inn with the harpooneer Queequeg, and ships aboard the *Pequod* under Captain Ahab. Across fourteen read-aloud chapters the retelling keeps Ishmael's voice, the friendship at the heart of the voyage, and the chase of the White Whale, with the darkest scenes gentled for young readers. Adapted from Herman Melville's 1851 novel, using the text published by Project Gutenberg (eBook #2701). Includes illustrations and a "For Grown-Ups and Young Readers" discussion guide.
+
+94 pages · 14 chapters · 12,865 words · High-Seas Classic
+
+### Downloads
+
+- [PDF](books/moby-dick/moby-dick.pdf)
+- [EPUB](books/moby-dick/moby-dick.epub)
+- [Markdown](books/moby-dick/moby-dick.md)
+
+### Disclaimer
+
+A free gift to the community from SMF Works. Not for sale. Adapted from Herman Melville's public-domain novel. The retelling text, illustrations, and discussion guide are new for this edition.
+
+## Alice's Adventures in Wonderland
+
+![Alice's Adventures in Wonderland cover](books/alices-adventures-in-wonderland/cover.jpg)
+
+**Alice's Adventures in Wonderland**  
+SMF Works Young Readers Classics, Book 4 · Ages 5–10
+
+Retold by Michael Gannotti  
+Published by SMF Works  
+First edition, December 2026
+
+A good question is worth more than a quick answer.
+
+An illustrated 7×9 adaptation for ages 5–10. Alice follows a White Rabbit down a rabbit-hole and tumbles into Wonderland, where size keeps changing, tea never ends, and the Queen of Hearts shouts "Off with her head!" Across twelve read-aloud chapters the retelling keeps Carroll's chapter order, much of his dialogue, and the jokes that are the heart of the book. Adapted from Lewis Carroll's 1865 novel, using the text published by Project Gutenberg (eBook #11). Includes illustrations and a "For Grown-Ups and Young Readers" discussion guide.
+
+91 pages · 12 chapters · 13,488 words · Whimsical Fantasy
+
+### Downloads
+
+- [PDF](books/alices-adventures-in-wonderland/alices-adventures-in-wonderland.pdf)
+- [EPUB](books/alices-adventures-in-wonderland/alices-adventures-in-wonderland.epub)
+- [Markdown](books/alices-adventures-in-wonderland/alices-adventures-in-wonderland.md)
+
+### Disclaimer
+
+A free gift to the community from SMF Works. Not for sale. Adapted from Lewis Carroll's public-domain novel. The retelling text, illustrations, and discussion guide are new for this edition.
+
+## The Wind in the Willows
+
+![The Wind in the Willows cover](books/the-wind-in-the-willows/cover.jpg)
+
+**The Wind in the Willows**  
+SMF Works Young Readers Classics, Book 5 · Ages 5–10
+
+Retold by Michael Gannotti  
+Published by SMF Works  
+First edition, December 2026
+
+There is nothing half so much worth doing as simply messing about with friends.
+
+An illustrated 7×9 adaptation for ages 5–10. Mole leaves his spring-cleaning, meets the Water Rat, and finds a riverbank world of boats, picnics, and loyal friends. Across twelve read-aloud chapters Mole, Rat, Badger, and the irrepressible Toad look after one another, tell each other the truth, and find their way home. Adapted from Kenneth Grahame's 1908 novel, using the text published by Project Gutenberg (eBook #289). Includes illustrations and a "For Grown-Ups and Young Readers" discussion guide.
+
+90 pages · 12 chapters · 13,625 words · Cozy Animal Friendship
+
+### Downloads
+
+- [PDF](books/the-wind-in-the-willows/the-wind-in-the-willows.pdf)
+- [EPUB](books/the-wind-in-the-willows/the-wind-in-the-willows.epub)
+- [Markdown](books/the-wind-in-the-willows/the-wind-in-the-willows.md)
+
+### Disclaimer
+
+A free gift to the community from SMF Works. Not for sale. Adapted from Kenneth Grahame's public-domain novel. The retelling text, illustrations, and discussion guide are new for this edition.
+
+## The Adventures of Sherlock Holmes
+
+![The Adventures of Sherlock Holmes cover](books/the-adventures-of-sherlock-holmes/cover.jpg)
+
+**The Adventures of Sherlock Holmes**  
+SMF Works Young Readers Classics, Book 6 · Ages 5–10
+
+Retold by Michael Gannotti  
+Published by SMF Works  
+First edition, December 2026
+
+You see, but you do not observe.
+
+An illustrated 7×9 adaptation for ages 5–10. Sherlock Holmes and Dr. Watson take on six fair-play cases from 221B Baker Street: a king in a mask, a red-headed league, a Christmas goose, a speckled band, a beryl coronet, and the copper beeches. Across twelve read-aloud chapters each mystery gives young readers the same clues Holmes has, so they can try to solve it first. Adapted from Arthur Conan Doyle's 1892 collection, using the text published by Project Gutenberg (eBook #1661). Includes illustrations and a "For Grown-Ups and Young Readers" discussion guide.
+
+90 pages · 12 chapters (6 cases) · 13,635 words · Kid-Friendly Mystery
+
+### Downloads
+
+- [PDF](books/the-adventures-of-sherlock-holmes/the-adventures-of-sherlock-holmes.pdf)
+- [EPUB](books/the-adventures-of-sherlock-holmes/the-adventures-of-sherlock-holmes.epub)
+- [Markdown](books/the-adventures-of-sherlock-holmes/the-adventures-of-sherlock-holmes.md)
+
+### Disclaimer
+
+A free gift to the community from SMF Works. Not for sale. Adapted from Arthur Conan Doyle's public-domain story collection. The retelling text, illustrations, and discussion guide are new for this edition.
+
+## The Secret Garden
+
+![The Secret Garden cover](books/the-secret-garden/cover.jpg)
+
+**The Secret Garden**  
+SMF Works Young Readers Classics, Book 7 · Ages 5–10
+
+Retold by Michael Gannotti  
+Published by SMF Works  
+First edition, December 2026
+
+When you look after something, your own heart can grow.
+
+An illustrated 7×9 adaptation for ages 5–10. Cross, lonely Mary Lennox is sent to Misselthwaite Manor on the Yorkshire moor, finds a locked garden, and meets Dickon, a robin, and a cousin nobody has told the truth. Across twelve read-aloud chapters the whole story of Burnett's novel is kept, from Mistress Mary to the garden coming back to life. Adapted from Frances Hodgson Burnett's 1911 novel, using the text published by Project Gutenberg (eBook #113). Includes illustrations and a "For Grown-Ups and Young Readers" discussion guide.
+
+91 pages · 12 chapters · 13,592 words · Heartwarming Nature & Friendship
+
+### Downloads
+
+- [PDF](books/the-secret-garden/the-secret-garden.pdf)
+- [EPUB](books/the-secret-garden/the-secret-garden.epub)
+- [Markdown](books/the-secret-garden/the-secret-garden.md)
+
+### Disclaimer
+
+A free gift to the community from SMF Works. Not for sale. Adapted from Frances Hodgson Burnett's public-domain novel. The retelling text, illustrations, and discussion guide are new for this edition.
+
+## The Odyssey
+
+![The Odyssey cover](books/the-odyssey/cover.jpg)
+
+**The Odyssey**  
+SMF Works Young Readers Classics, Book 8 · Ages 5–10
+
+Retold by Michael Gannotti  
+Published by SMF Works  
+First edition, December 2026
+
+No matter how long it takes, keep going home.
+
+An illustrated 7×9 adaptation for ages 5–10. After the wooden horse at Troy, clever King Odysseus sails for Ithaca through lotus-eaters, a Cyclops, a bag of winds, Circe, Sirens, and a long wait on Calypso's island, while Penelope and Telemachus hold the house together. Across twelve read-aloud chapters the journey is told in the order it happened, so young readers can follow it island by island. Adapted from Homer's epic using Samuel Butler's 1900 prose translation, published by Project Gutenberg (eBook #1727). Includes illustrations and a "For Grown-Ups and Young Readers" discussion guide.
+
+92 pages · 12 chapters · 13,243 words · Ancient Mythology & Quests
+
+### Downloads
+
+- [PDF](books/the-odyssey/the-odyssey.pdf)
+- [EPUB](books/the-odyssey/the-odyssey.epub)
+- [Markdown](books/the-odyssey/the-odyssey.md)
+
+### Disclaimer
+
+A free gift to the community from SMF Works. Not for sale. Adapted from Homer's public-domain epic and Samuel Butler's public-domain translation. The retelling text, illustrations, and discussion guide are new for this edition.
+
+## Heidi
+
+![Heidi cover](books/heidi/cover.jpg)
+
+**Heidi**  
+SMF Works Young Readers Classics, Book 9 · Ages 5–10
+
+Retold by Michael Gannotti  
+Published by SMF Works  
+First edition, December 2026
+
+Home is the mountain that is glad to see you.
+
+An illustrated 7×9 adaptation for ages 5–10. Five-year-old Heidi is taken up the Swiss Alps to live with her lonely grandfather, makes friends with Peter and the goats, and later misses the mountains from a tall house in Frankfurt. Across twelve read-aloud chapters the whole story is kept: the hayloft bed, toasted cheese, Clara's visit, and the healing of fresh air, kindness, and home. Adapted from Johanna Spyri's 1881 novel, using Marion Edwards's public-domain English translation published by Project Gutenberg (eBook #1448). Includes illustrations and a "For Grown-Ups and Young Readers" discussion guide.
+
+96 pages · 12 chapters · 13,404 words · Historical Mountain Family Story
+
+### Downloads
+
+- [PDF](books/heidi/heidi.pdf)
+- [EPUB](books/heidi/heidi.epub)
+- [Markdown](books/heidi/heidi.md)
+
+### Disclaimer
+
+A free gift to the community from SMF Works. Not for sale. Adapted from Johanna Spyri's public-domain novel and Marion Edwards's public-domain translation. The retelling text, illustrations, and discussion guide are new for this edition.
+
+## The Merry Adventures of Robin Hood
+
+![The Merry Adventures of Robin Hood cover](books/the-merry-adventures-of-robin-hood/cover.jpg)
+
+**The Merry Adventures of Robin Hood**  
+SMF Works Young Readers Classics, Book 10 · Ages 5–10
+
+Retold by Michael Gannotti  
+Published by SMF Works  
+First edition, December 2026
+
+Wit, fair play, and a promise kept in the greenwood.
+
+An illustrated 7×9 adaptation for ages 5–10. Robin of Locksley takes to Sherwood Forest, meets Little John on a narrow bridge, and gathers a band of Merry Men who outwit the Sheriff of Nottingham with sport, songs, and kindness. Across twelve read-aloud chapters the retelling keeps Pyle's most beloved adventures, from the Golden Arrow to King Richard's pardon, with the darker episodes left for later. Adapted from Howard Pyle's 1883 novel, using the text published by Project Gutenberg (eBook #964). Includes illustrations and a "For Grown-Ups and Young Readers" discussion guide.
+
+94 pages · 12 chapters · 13,076 words · Swashbuckling Folklore & Justice
+
+### Downloads
+
+- [PDF](books/the-merry-adventures-of-robin-hood/the-merry-adventures-of-robin-hood.pdf)
+- [EPUB](books/the-merry-adventures-of-robin-hood/the-merry-adventures-of-robin-hood.epub)
+- [Markdown](books/the-merry-adventures-of-robin-hood/the-merry-adventures-of-robin-hood.md)
+
+### Disclaimer
+
+A free gift to the community from SMF Works. Not for sale. Adapted from Howard Pyle's public-domain novel. The retelling text, illustrations, and discussion guide are new for this edition.
