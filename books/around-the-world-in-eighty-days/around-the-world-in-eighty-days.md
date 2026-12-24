@@ -712,7 +712,7 @@ Sitting right there, calmly holding a silk top hat in his lap, with a radiant Pr
 
 Forgetting all about the four-story pyramid balanced on his shoulders, Passepartout let out a joyful roar that shook the lanterns:
 
-"**MY MASTER!! MONSIEUR FOGG!!**"
+"**MY MASTER! MONSIEUR FOGG!**"
 
 He leaped straight forward off the mat, waving both arms in pure delight!
 
@@ -804,7 +804,7 @@ The locomotive backed a full mile down the snowy track. Forster shoveled coal un
 
 "Hold onto your hats!" roared Forster—and threw the throttle wide open!
 
-*CHUG-CHUG-CHUG-CHUGGA-CHUGGA-ROAR!!*
+*CHUG-CHUG-CHUG-CHUGGA-CHUGGA-ROAR!*
 
 The express shot forward like a cannonball! Snow flew in blinding white plumes on both sides! The carriages rattled and bounced as the speed climbed—forty, fifty, sixty miles an hour!
 
@@ -972,7 +972,7 @@ A minute later, Captain Speedy stomped out onto the windy deck, folding his arms
 
 Captain Speedy blinked twice, did the math in his head—*sixty thousand dollars AND I still get to keep my iron hull and steam engine?!*—and broke into the biggest, happiest grin ever seen on the North Atlantic!
 
-"Done!!" roared Speedy, shaking Mr. Fogg's hand so hard his top hat wobbled. "Burn every splinter, mister! Here's the first axe!"
+"Done!" roared Speedy, shaking Mr. Fogg's hand so hard his top hat wobbled. "Burn every splinter, mister! Here's the first axe!"
 
 * * *
 
@@ -1058,11 +1058,11 @@ Less than ten minutes later, the front door flew open with a bang!
 
 Passepartout came bursting back into the parlor—coat flapping, hair wild, eyes wide as dinner plates, gasping for air!
 
-"Monsieur!! Monsieur Fogg!!" he shouted, waving both arms like a windmill. "You *cannot* be married tomorrow—because tomorrow is **Sunday**, not Monday!!"
+"Monsieur! Monsieur Fogg!" he shouted, waving both arms like a windmill. "You *cannot* be married tomorrow—because tomorrow is **Sunday**, not Monday!"
 
 Mr. Fogg blinked in astonishment. "Sunday? Nonsense, Passepartout—today is Sunday, December 22!"
 
-"NO, MONSIEUR!!" roared Passepartout in pure triumph. "I just spoke to the Reverend Wilson! Today is **SATURDAY, DECEMBER 21**!! We arrived in London **TWENTY-FOUR HOURS EARLY**!! And it is twenty-five minutes past eight right now—you have **TWENTY MINUTES** to reach the Reform Club!!"
+"NO, MONSIEUR!" roared Passepartout in pure triumph. "I just spoke to the Reverend Wilson! Today is **SATURDAY, DECEMBER 21**! We arrived in London **TWENTY-FOUR HOURS EARLY**! And it is twenty-five minutes past eight right now—you have **TWENTY MINUTES** to reach the Reform Club!"
 
 Phileas Fogg stared for half a heartbeat—and suddenly understood the greatest scientific marvel of his whole journey!
 
@@ -1140,9 +1140,7 @@ Yet when Phileas Fogg married dear Aouda two days later—with Passepartout prou
 8. *The Odyssey*, adapted from Homer (Samuel Butler's 1900 translation)
 9. *Heidi*, adapted from Johanna Spyri (1881)
 10. *The Merry Adventures of Robin Hood*, adapted from Howard Pyle (1883)
-
-*New & Upcoming Additions:*
-
-- *Around the World in Eighty Days*, adapted from Jules Verne (1872)
-- *Black Beauty*, adapted from Anna Sewell (1877)
-- *The Call of the Wild*, adapted from Jack London (1903)
+11. *The Jungle Book*, adapted from Rudyard Kipling (1894)
+12. *Around the World in Eighty Days*, adapted from Jules Verne (1872)
+13. *Black Beauty*, adapted from Anna Sewell (1877)
+14. *The Call of the Wild*, adapted from Jack London (1903)

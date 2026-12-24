@@ -649,7 +649,7 @@ He hopped out of the cotton wool, decided at once that cotton wool was not good 
 
 "Don't be frightened, Teddy," his father laughed. "That is his way of making friends."
 
-"Ouch! He's tickling under my chin!" Teddy giggled as Rikki-tikki poked his pink nose between the boy's collar and neck. Then Rikki-tikki trotted down Teddy's sleeve, sniffed Teddy's shoe, inspected the shiny brass inkwell on the writing-desk—getting a tiny black dot on the very tip of his nose—nibbled a sweet slice of banana at the breakfast table, and decided on the spot that this warm, friendly bungalow was the finest home any mongoose could ever wish for! to tickle his chin with his whiskers, explored the inkwell on the writing-desk, 
+"Ouch! He's tickling under my chin!" Teddy giggled as Rikki-tikki poked his pink nose between the boy's collar and neck. Then Rikki-tikki trotted down Teddy's sleeve, sniffed Teddy's shoe, inspected the shiny brass inkwell on the writing-desk—getting a tiny black dot on the very tip of his nose—nibbled a sweet slice of banana at the breakfast table, and decided on the spot that this warm, friendly bungalow was the finest home any mongoose could ever wish for!
 
 "He is so tame!" Teddy laughed delightedly as Rikki-tikki perched proudly on his knee. "Can he stay with us forever?"
 

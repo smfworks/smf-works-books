@@ -62,9 +62,9 @@ The backyard maple leaves stopped rustling. Even the distant hum of traffic on M
 
 With it came a clean, comforting scent that made Bramble's tail give one slow, involuntary thump: fresh cedar shavings and crisp autumn apples.
 
-Bramble lifted his shaggy head, parting his bangs, and saw **Angel Rowan**.
+Bramble lifted his shaggy head, parting his bangs, and saw Angel Rowan.
 
-Angel Rowan was tall and softly luminous, draped in a robe the color of early morning, with wings made not of sharp feathers but of gentle, drifting golden light. Only Bramble could see the Angel. Inside the kitchen window, Eli did not look up from his pencil.
+Angel Rowan was tall and softly luminous, draped in a robe the color of pale October dawn, with wings made not of sharp feathers but of gentle, drifting golden light. Only Bramble could see the Angel. Inside the kitchen window, Eli did not look up from his pencil.
 
 *Good evening, Bramble,* Angel Rowan said. The voice was quiet, unhurried, and warm as a woolen blanket.
 
@@ -272,7 +272,7 @@ Bramble stood very still at the edge of the driveway, his shaggy cream-and-silve
 
 That evening, as twilight turned the sky dusty blue and a single warm light glowed in Eli's upstairs bedroom window, the wind hushed once more.
 
-The familiar, comforting scent of fresh cedar shavings and crisp autumn apples drifted across the grass. Warm honey-gold light pooled gently beneath the maple branches, and **Angel Rowan** knelt down in the fallen leaves at Bramble's eye level, soft and luminous as a lantern in the dusk.
+The familiar, comforting scent of fresh cedar shavings and crisp autumn apples drifted across the grass. Warm honey-gold light pooled gently beneath the maple branches, and Angel Rowan knelt down in the fallen leaves at Bramble's eye level, soft and luminous as a lantern in the dusk.
 
 *You have a heavy heart tonight, Bramble,* Angel Rowan said gently.
 
@@ -392,7 +392,7 @@ Dusk crept softly into the bedroom, turning the rain outside the window a cool d
 
 Then a warm amber glow bloomed beside the rain-streaked glass.
 
-The scent of fresh cedar shavings and crisp autumn apples filled the quiet room. Bramble lifted his shaggy head an inch—careful not to wake his sleeping boy—and gazed up through his bangs at **Angel Rowan**, standing softly luminous beside the windowpane, filling the gray dusk with honey-colored peace.
+The scent of fresh cedar shavings and crisp autumn apples filled the quiet room. Bramble lifted his shaggy head an inch—careful not to wake his sleeping boy—and gazed up through his bangs at Angel Rowan, standing softly luminous beside the windowpane, filling the gray dusk with honey-colored peace.
 
 *Hello, Bramble,* Angel Rowan whispered, so gently that the sound seemed woven right into the patter of the rain.
 
@@ -557,7 +557,7 @@ Bramble trotted out into the crisp morning air while Eli was inside lacing up hi
 
 Warm golden light—soft and rich as morning honey—gathered beside the weathered cedar fence, carrying the clean, unmistakable perfume of fresh cedar shavings and crisp autumn apples.
 
-Bramble sat tall on the leaf-strewn grass, his dark-green leather collar catching the light, and wagged his shaggy silver tail joyfully at **Angel Rowan**.
+Bramble sat tall on the leaf-strewn grass, his dark-green leather collar catching the light, and wagged his shaggy silver tail joyfully at Angel Rowan.
 
 *Good morning, Bramble,* Angel Rowan said warmly.
 
