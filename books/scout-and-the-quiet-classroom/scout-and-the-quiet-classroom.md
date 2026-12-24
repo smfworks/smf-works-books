@@ -88,7 +88,7 @@ It smelled of warm honey and freshly sharpened cedar pencils.
 
 Scout's listening ear shot straight up.
 
-Standing right beside the rough bark of the elm tree was a tall, softly glowing figure—mostly golden light, with a robe the color of early morning and wings like soft sunbeams spilling through kitchen curtains.
+Standing right beside the rough bark of the elm tree was a tall, softly glowing figure—mostly golden light, with a robe the color of pale dawn mist and wings like warm sunlight slanting through kitchen curtains.
 
 "Good morning, Scout," said the warm, quiet voice.
 
@@ -300,7 +300,7 @@ A soft hush wrapped around the back porch. The air warmed, carrying the unmistak
 
 Beside the porch railing, the pale twilight bloomed into rich honey-golden light.
 
-Angel Finch stood gently in the glow, tall and luminous in a robe the color of morning, wings like soft diffused lantern-light.
+Angel Finch stood gently in the glow, tall and luminous in a cloak of pale amber light, wings soft as diffused lantern-glow.
 
 "Hello, Scout," Finch said quietly. "That was a very heavy sigh for a fourteen-pound dog."
 
@@ -680,7 +680,7 @@ Scout lingered for a moment beneath the grand spreading elm tree by the sidewalk
 
 As he looked up through the arching branches, the late-afternoon sun deepened into rich, radiant honey-gold. The neighborhood hum softened into a gentle hush, and a warm breeze brushed Scout's wiry whiskers—smelling unmistakably of warm honey and freshly sharpened cedar pencils.
 
-Angel Finch glowed warmly beside the broad trunk of the elm tree, smiling down at the little grizzle-and-tan terrier.
+Angel Finch stood bathed in soft gold beside the rough-barked elm, smiling down at the little grizzle-and-tan terrier.
 
 "Hello, Scout," Angel Finch said softly. "Look at her."
 
@@ -690,11 +690,11 @@ Scout glanced up the sunlit path toward the cream-and-sage house. On the wooden 
 
 "Some teachers stand at a chalkboard, Scout," Angel Finch said, glowing like late-October honey. "The best ones sit quietly by a pair of brown boots and listen first. Your commission is complete."
 
-Scout's tilted right ear drooped just a fraction. "Complete? Does that mean I don't walk her to the brick gate anymore? Or sit on the braided rug for Reading Hour?"
+Scout's tilted right ear sagged slightly. "Complete? Does that mean I don't walk her to the brick gate anymore? Or sit on the braided rug for Reading Hour?"
 
-Angel Finch laughed softly, a sound like golden elm leaves rustling in a gentle wind. "Oh, Scout," Finch said warmly. "A helper's job can finish. A home is forever."
+Angel Finch laughed quietly, a sound like dry elm leaves tumbling across a sunny lawn. "Oh, Scout," Finch said warmly. "A helper's job can finish. A home is forever."
 
-Then the radiant golden light drifted upward through the elm canopy, scattering like luminous autumn leaves into the clear blue sky. Angel Finch was gone.
+Then the warm shimmer rose slowly through the high elm branches, dissolving like sun-sparks into the clear blue sky. Angel Finch was gone.
 
 A warm, honey-and-cedar breeze swirled down the sidewalk and brushed across the front porch.
 

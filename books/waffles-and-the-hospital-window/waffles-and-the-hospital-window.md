@@ -36,7 +36,7 @@ The afternoon sunlight streaming across the tiles deepened from pale spring yell
 
 Waffles lifted his head. His long ears slid backward off his cheeks.
 
-Standing beside the tall window, mostly made of warm golden light with a kind, gentle face, a robe the color of morning, and wings like soft sunbeams, was Angel Lark.
+Standing beside the tall window, mostly made of warm golden light with a kind, gentle face, a robe spun from pale sunrise light, and wings like warm April sunbeams, was Angel Lark.
 
 *Hello, Waffles,* Angel Lark said, in a voice as clear and warm as a meadowlark singing over a quiet field.
 
@@ -44,7 +44,7 @@ Waffles sat up promptly—which took a second, because basset hounds have a grea
 
 Angel Lark smiled, and the honey light brightened. *No, Waffles. I am here with a commission.*
 
-Waffles's soulful amber eyes widened. He knew what a commission meant. It meant a special job from someone who trusted him.
+Waffles's soulful amber eyes widened. He knew what a commission meant. It meant a quiet errand entrusted to him by someone who knew his heart.
 
 *Down this hallway, in Room 412, there is a nine-year-old girl named Clara,* Angel Lark said gently. *Three weeks ago she fell from the old apple tree in her backyard and broke her leg badly. The doctors fixed the bone, and it is healing—but healing takes a long, slow time. The hardest part for Clara isn't the morning doctors or the medicine. It is the slowest afternoons, between two and half past four, when the clock seems to stop and the world outside her window keeps moving without her.*
 
@@ -570,7 +570,7 @@ The sunlight spilling over the honeysuckle fence deepened into radiant, glowing 
 
 Waffles lifted his velvety head, his soulful amber eyes shining.
 
-Beside the flowering honeysuckle fence stood Angel Lark, tall and luminous in a robe the color of morning, wings of gentle golden light shimmering softly against the spring blue sky.
+Beside the flowering honeysuckle fence stood Angel Lark, tall and radiant in a garment of pale sunrise light, wings of gentle golden light shimmering softly against the spring blue sky.
 
 *Good morning, Waffles,* Angel Lark said warmly.
 
