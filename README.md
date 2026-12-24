@@ -2,7 +2,7 @@
 
 A growing collection of free books from SMF Works. We explore how humans and AI can actually work together, and we write the practical guides that put that power in the hands of everyday people.
 
-**40 free books** · [Practical Guides](#practical-guides) (7) · [Angels Helpers](#angels-helpers) (9) · [Young Readers Classics](#young-readers-classics) (14) · [Faith Series](#smf-works-faith-series-books-110) (10)
+**41 free books** · [Practical Guides](#practical-guides) (7) · [Angels Helpers](#angels-helpers) (9) · [Young Readers Classics](#young-readers-classics) (14) · [Faith Series](#smf-works-faith-series-books-111) (11)
 
 Click any cover to open it full size. Open **Details & synopsis** under a book for its full description, credits, and disclaimer. Every book is free to download as PDF, EPUB, and Markdown.
 
@@ -927,9 +927,9 @@ An illustrated 7×9 adaptation for ages 5–10. Buck is taken from a sunlit Cali
 
 [Back to top](#smf-works-books)
 
-## SMF Works Faith Series (Books 1–10)
+## SMF Works Faith Series (Books 1–11)
 
-A 10-book illustrated Christian Bible storybook series for ages 5–10 (6 Old Testament + 4 New Testament), retold by Michael Gannotti. Every volume is centered on faith in God and Jesus as the Son of God, with family discussion questions and a closing prayer.
+An 11-book illustrated Christian Bible storybook series for ages 5–10 (6 Old Testament + 5 New Testament), retold by Michael Gannotti. Every volume is centered on faith in God and Jesus as the Son of God, with family discussion questions and a closing prayer.
 
 <table>
 <tr>
@@ -1225,6 +1225,37 @@ Published by SMF Works
 First edition, December 2026
 
 An illustrated Christian Bible storybook for ages 5–10, and the joyful capstone of the series. Palm Sunday, the Last Supper, the quiet Saturday, the stone rolled away at dawn, Mary hearing her name, breakfast with Jesus on the shore of Galilee, and His forever promise: “I am with you always.” Every story in the series leads to Jesus, the risen Son of God. Includes illustrations, family discussion questions, and a closing prayer.
+
+**Disclaimer:** A free gift to the community from SMF Works. Not for sale. Retold from Scripture for young readers.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="140" valign="top">
+<a href="books/the-first-christmas-night/cover.jpg"><img src="books/the-first-christmas-night/cover.jpg" width="120" alt="The First Christmas Night cover"></a>
+</td>
+<td valign="top">
+
+### The First Christmas Night
+
+A Christmas Eve Read-Aloud of the Birth of Jesus  
+SMF Works Faith Series, Book 11 · Ages 5–10 · Luke 2:1–20; Isaiah 9:6; Micah 5:2; John 1:14  
+
+*Glory to God in the highest!*
+
+~45 minutes · 49 pages · 9 chapters · 7,191 words  
+**Download:** [PDF](books/the-first-christmas-night/the-first-christmas-night.pdf) · [EPUB](books/the-first-christmas-night/the-first-christmas-night.epub) · [Markdown](books/the-first-christmas-night/the-first-christmas-night.md)
+
+<details>
+<summary>Details &amp; synopsis</summary>
+
+Retold by Michael Gannotti  
+Published by SMF Works  
+First edition, December 2026
+
+An illustrated Christmas Eve family read-aloud for ages 5–10. Mary and Joseph arrive in crowded Bethlehem, Jesus the Son of God is born and laid in a manger, angels fill the night sky with glory, and shepherds run through the sleeping lanes to worship Him. Isaiah’s promise of a Child called Mighty God and Prince of Peace, Micah’s naming of little Bethlehem, and John’s word that the Word became flesh all meet on this one holy night. Includes illustrations, Christmas Eve family discussion questions, and a closing prayer.
 
 **Disclaimer:** A free gift to the community from SMF Works. Not for sale. Retold from Scripture for young readers.
 
