@@ -2,7 +2,7 @@
 
 A growing collection of free books from SMF Works. We explore how humans and AI can actually work together, and we write the practical guides that put that power in the hands of everyday people.
 
-**30 free books** · [Practical Guides](#practical-guides) (7) · [Angels Helpers](#angels-helpers) (9) · [Young Readers Classics](#young-readers-classics) (14)
+**40 free books** · [Practical Guides](#practical-guides) (7) · [Angels Helpers](#angels-helpers) (9) · [Young Readers Classics](#young-readers-classics) (14) · [Faith Series](#smf-works-faith-series-books-110) (10)
 
 Click any cover to open it full size. Open **Details & synopsis** under a book for its full description, credits, and disclaimer. Every book is free to download as PDF, EPUB, and Markdown.
 
@@ -918,6 +918,315 @@ First edition, December 2026
 An illustrated 7×9 adaptation for ages 5–10. Buck is taken from a sunlit California valley and carried north into the Klondike, where he learns snow, sled work, and the long trail to Dawson. Across twelve read-aloud chapters he earns the lead harness, finds a true friend in John Thornton, and hears the call of the northern woods, with the harshest frontier scenes gentled for young readers. Adapted from Jack London's 1903 novel, using the text published by Project Gutenberg (eBook #215). Includes illustrations and a "For Grown-Ups and Young Readers" discussion guide.
 
 **Disclaimer:** A free gift to the community from SMF Works. Not for sale. Adapted from Jack London's public-domain novel. The retelling text, illustrations, and discussion guide are new for this edition.
+
+</details>
+
+</td>
+</tr>
+</table>
+
+[Back to top](#smf-works-books)
+
+## SMF Works Faith Series (Books 1–10)
+
+A 10-book illustrated Christian Bible storybook series for ages 5–10 (6 Old Testament + 4 New Testament), retold by Michael Gannotti. Every volume is centered on faith in God and Jesus as the Son of God, with family discussion questions and a closing prayer.
+
+<table>
+<tr>
+<td width="140" valign="top">
+<a href="books/noah-and-the-great-rainbow/cover.jpg"><img src="books/noah-and-the-great-rainbow/cover.jpg" width="120" alt="Noah and the Great Rainbow cover"></a>
+</td>
+<td valign="top">
+
+### Noah and the Great Rainbow
+
+SMF Works Faith Series, Book 1 · Ages 5–10 · Genesis 1–9  
+
+*God always keeps His promises.*
+
+~45 minutes · 50 pages · 9 chapters · 7,481 words  
+**Download:** [PDF](books/noah-and-the-great-rainbow/noah-and-the-great-rainbow.pdf) · [EPUB](books/noah-and-the-great-rainbow/noah-and-the-great-rainbow.epub) · [Markdown](books/noah-and-the-great-rainbow/noah-and-the-great-rainbow.md)
+
+<details>
+<summary>Details &amp; synopsis</summary>
+
+Retold by Michael Gannotti  
+Published by SMF Works  
+First edition, December 2026
+
+An illustrated Christian Bible storybook for ages 5–10. From Creation’s seven days to Noah building the ark in the sunshine, the forty days of rain, the dove with the olive leaf, and the great rainbow after the flood, this retelling shows the living God who keeps every promise—and who later sent His Son, Jesus, to bring us safely home. Includes illustrations, family discussion questions, and a closing prayer.
+
+**Disclaimer:** A free gift to the community from SMF Works. Not for sale. Retold from Scripture for young readers.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="140" valign="top">
+<a href="books/joseph-and-the-coat-of-many-colors/cover.jpg"><img src="books/joseph-and-the-coat-of-many-colors/cover.jpg" width="120" alt="Joseph and the Coat of Many Colors cover"></a>
+</td>
+<td valign="top">
+
+### Joseph and the Coat of Many Colors
+
+SMF Works Faith Series, Book 2 · Ages 5–10 · Genesis 37–50  
+
+*God can turn sorrow into good.*
+
+~45 minutes · 51 pages · 9 chapters · 7,568 words  
+**Download:** [PDF](books/joseph-and-the-coat-of-many-colors/joseph-and-the-coat-of-many-colors.pdf) · [EPUB](books/joseph-and-the-coat-of-many-colors/joseph-and-the-coat-of-many-colors.epub) · [Markdown](books/joseph-and-the-coat-of-many-colors/joseph-and-the-coat-of-many-colors.md)
+
+<details>
+<summary>Details &amp; synopsis</summary>
+
+Retold by Michael Gannotti  
+Published by SMF Works  
+First edition, December 2026
+
+An illustrated Christian Bible storybook for ages 5–10. Joseph is given a coat of many colors, betrayed by his brothers, and carried far from home. Through slavery, prison, and famine he stays faithful to the living God, rises to save a nation, and chooses forgiveness. His story points young readers to Jesus, the Son of God. Includes illustrations, family discussion questions, and a closing prayer.
+
+**Disclaimer:** A free gift to the community from SMF Works. Not for sale. Retold from Scripture for young readers.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="140" valign="top">
+<a href="books/moses-and-the-parted-sea/cover.jpg"><img src="books/moses-and-the-parted-sea/cover.jpg" width="120" alt="Moses and the Parted Sea cover"></a>
+</td>
+<td valign="top">
+
+### Moses and the Parted Sea
+
+SMF Works Faith Series, Book 3 · Ages 5–10 · Exodus 1–15  
+
+*The living God hears every prayer.*
+
+~45 minutes · 48 pages · 9 chapters · 7,272 words  
+**Download:** [PDF](books/moses-and-the-parted-sea/moses-and-the-parted-sea.pdf) · [EPUB](books/moses-and-the-parted-sea/moses-and-the-parted-sea.epub) · [Markdown](books/moses-and-the-parted-sea/moses-and-the-parted-sea.md)
+
+<details>
+<summary>Details &amp; synopsis</summary>
+
+Retold by Michael Gannotti  
+Published by SMF Works  
+First edition, December 2026
+
+An illustrated Christian Bible storybook for ages 5–10. A baby is hidden in a basket of reeds, God speaks from a bush that does not burn, Moses stands before Pharaoh, and Israel walks on dry ground through the parted sea. The Passover lamb and the rescue at the water point forward to Jesus, the Son of God, the Lamb of God. Includes illustrations, family discussion questions, and a closing prayer.
+
+**Disclaimer:** A free gift to the community from SMF Works. Not for sale. Retold from Scripture for young readers.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="140" valign="top">
+<a href="books/david-and-the-five-smooth-stones/cover.jpg"><img src="books/david-and-the-five-smooth-stones/cover.jpg" width="120" alt="David and the Five Smooth Stones cover"></a>
+</td>
+<td valign="top">
+
+### David and the Five Smooth Stones
+
+SMF Works Faith Series, Book 4 · Ages 5–10 · 1 Samuel 16–17  
+
+*The battle belongs to the Lord.*
+
+~45 minutes · 52 pages · 9 chapters · 7,313 words  
+**Download:** [PDF](books/david-and-the-five-smooth-stones/david-and-the-five-smooth-stones.pdf) · [EPUB](books/david-and-the-five-smooth-stones/david-and-the-five-smooth-stones.epub) · [Markdown](books/david-and-the-five-smooth-stones/david-and-the-five-smooth-stones.md)
+
+<details>
+<summary>Details &amp; synopsis</summary>
+
+Retold by Michael Gannotti  
+Published by SMF Works  
+First edition, December 2026
+
+An illustrated Christian Bible storybook for ages 5–10. A young shepherd with a harp cares for his father’s sheep, is chosen because God looks at the heart, and steps forward when everyone else is afraid. With five smooth stones he faces Goliath, trusting the living God. David’s story points to Jesus, the Son of God, the Good Shepherd born in Bethlehem. Includes illustrations, family discussion questions, and a closing prayer.
+
+**Disclaimer:** A free gift to the community from SMF Works. Not for sale. Retold from Scripture for young readers.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="140" valign="top">
+<a href="books/daniel-in-the-lions-den/cover.jpg"><img src="books/daniel-in-the-lions-den/cover.jpg" width="120" alt="Daniel in the Lions' Den cover"></a>
+</td>
+<td valign="top">
+
+### Daniel in the Lions' Den
+
+SMF Works Faith Series, Book 5 · Ages 5–10 · Daniel 1–6  
+
+*Keep praying with an open window.*
+
+~45 minutes · 48 pages · 9 chapters · 7,110 words  
+**Download:** [PDF](books/daniel-in-the-lions-den/daniel-in-the-lions-den.pdf) · [EPUB](books/daniel-in-the-lions-den/daniel-in-the-lions-den.epub) · [Markdown](books/daniel-in-the-lions-den/daniel-in-the-lions-den.md)
+
+<details>
+<summary>Details &amp; synopsis</summary>
+
+Retold by Michael Gannotti  
+Published by SMF Works  
+First edition, December 2026
+
+An illustrated Christian Bible storybook for ages 5–10. Far from home in Babylon, Daniel and his friends honor God in small choices, stand with Him in the fiery furnace, and keep praying even when it is forbidden. Daniel spends a quiet night among the lions and walks out untouched at dawn. His deliverance from a sealed den points to Jesus, the Son of God, who walked out of a sealed tomb. Includes illustrations, family discussion questions, and a closing prayer.
+
+**Disclaimer:** A free gift to the community from SMF Works. Not for sale. Retold from Scripture for young readers.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="140" valign="top">
+<a href="books/queen-esthers-courage/cover.jpg"><img src="books/queen-esthers-courage/cover.jpg" width="120" alt="Queen Esther's Courage cover"></a>
+</td>
+<td valign="top">
+
+### Queen Esther's Courage
+
+SMF Works Faith Series, Book 6 · Ages 5–10 · Book of Esther  
+
+*For such a time as this.*
+
+~45 minutes · 52 pages · 9 chapters · 7,730 words  
+**Download:** [PDF](books/queen-esthers-courage/queen-esthers-courage.pdf) · [EPUB](books/queen-esthers-courage/queen-esthers-courage.epub) · [Markdown](books/queen-esthers-courage/queen-esthers-courage.md)
+
+<details>
+<summary>Details &amp; synopsis</summary>
+
+Retold by Michael Gannotti  
+Published by SMF Works  
+First edition, December 2026
+
+An illustrated Christian Bible storybook for ages 5–10. An orphan girl named Hadassah becomes Queen Esther and risks her own safety to speak up and save her people. Even when God’s name is not spoken aloud, His unseen hand is at work. Esther’s courage points forward to Jesus, the Son of God, who gave His life to save us. Includes illustrations, family discussion questions, and a closing prayer.
+
+**Disclaimer:** A free gift to the community from SMF Works. Not for sale. Retold from Scripture for young readers.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="140" valign="top">
+<a href="books/the-star-over-bethlehem/cover.jpg"><img src="books/the-star-over-bethlehem/cover.jpg" width="120" alt="The Star Over Bethlehem cover"></a>
+</td>
+<td valign="top">
+
+### The Star Over Bethlehem
+
+SMF Works Faith Series, Book 7 · Ages 5–10 · Luke 1–2; Matthew 1–2  
+
+*Immanuel—God with us.*
+
+~45 minutes · 50 pages · 9 chapters · 7,276 words  
+**Download:** [PDF](books/the-star-over-bethlehem/the-star-over-bethlehem.pdf) · [EPUB](books/the-star-over-bethlehem/the-star-over-bethlehem.epub) · [Markdown](books/the-star-over-bethlehem/the-star-over-bethlehem.md)
+
+<details>
+<summary>Details &amp; synopsis</summary>
+
+Retold by Michael Gannotti  
+Published by SMF Works  
+First edition, December 2026
+
+An illustrated Christian Bible storybook for ages 5–10. Mary says yes to God, Joseph obeys in a dream, shepherds hear angels on a quiet hillside, and wise men follow a bright new star to worship Jesus, the Son of God. This is the joyful heart of the series: the living God kept His promise by sending His own Son as Immanuel, God with us. Includes illustrations, family discussion questions, and a closing prayer.
+
+**Disclaimer:** A free gift to the community from SMF Works. Not for sale. Retold from Scripture for young readers.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="140" valign="top">
+<a href="books/five-loaves-two-fish-and-the-storm-at-sea/cover.jpg"><img src="books/five-loaves-two-fish-and-the-storm-at-sea/cover.jpg" width="120" alt="Five Loaves, Two Fish, and the Storm at Sea cover"></a>
+</td>
+<td valign="top">
+
+### Five Loaves, Two Fish, and the Storm at Sea
+
+SMF Works Faith Series, Book 8 · Ages 5–10 · Mark 4; John 6; Matthew 14  
+
+*Peace! Be still!*
+
+~45 minutes · 52 pages · 9 chapters · 7,221 words  
+**Download:** [PDF](books/five-loaves-two-fish-and-the-storm-at-sea/five-loaves-two-fish-and-the-storm-at-sea.pdf) · [EPUB](books/five-loaves-two-fish-and-the-storm-at-sea/five-loaves-two-fish-and-the-storm-at-sea.epub) · [Markdown](books/five-loaves-two-fish-and-the-storm-at-sea/five-loaves-two-fish-and-the-storm-at-sea.md)
+
+<details>
+<summary>Details &amp; synopsis</summary>
+
+Retold by Michael Gannotti  
+Published by SMF Works  
+First edition, December 2026
+
+An illustrated Christian Bible storybook for ages 5–10. Jesus calms a midnight storm on the Sea of Galilee, a boy shares five loaves and two fish so thousands can eat, and Jesus walks on the water to catch Peter by the hand. The disciples kneel and say, “Truly You are the Son of God!” Includes illustrations, family discussion questions, and a closing prayer.
+
+**Disclaimer:** A free gift to the community from SMF Works. Not for sale. Retold from Scripture for young readers.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="140" valign="top">
+<a href="books/the-good-samaritan-and-the-lost-sheep/cover.jpg"><img src="books/the-good-samaritan-and-the-lost-sheep/cover.jpg" width="120" alt="The Good Samaritan and the Lost Sheep cover"></a>
+</td>
+<td valign="top">
+
+### The Good Samaritan and the Lost Sheep
+
+SMF Works Faith Series, Book 9 · Ages 5–10 · Luke 10, 15; Matthew 13  
+
+*The Good Shepherd seeks the lost.*
+
+~45 minutes · 51 pages · 9 chapters · 7,368 words  
+**Download:** [PDF](books/the-good-samaritan-and-the-lost-sheep/the-good-samaritan-and-the-lost-sheep.pdf) · [EPUB](books/the-good-samaritan-and-the-lost-sheep/the-good-samaritan-and-the-lost-sheep.epub) · [Markdown](books/the-good-samaritan-and-the-lost-sheep/the-good-samaritan-and-the-lost-sheep.md)
+
+<details>
+<summary>Details &amp; synopsis</summary>
+
+Retold by Michael Gannotti  
+Published by SMF Works  
+First edition, December 2026
+
+An illustrated Christian Bible storybook for ages 5–10. Jesus tells warm, vivid parables: the sower and the soils, the tiny mustard seed, the Good Samaritan on the road to Jericho, the lost sheep, the lost coin, and the father who ran down the road. Through every story He shows the love of God the Father and welcomes little children as the Son of God and the Good Shepherd. Includes illustrations, family discussion questions, and a closing prayer.
+
+**Disclaimer:** A free gift to the community from SMF Works. Not for sale. Retold from Scripture for young readers.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="140" valign="top">
+<a href="books/the-first-easter-morning/cover.jpg"><img src="books/the-first-easter-morning/cover.jpg" width="120" alt="The First Easter Morning cover"></a>
+</td>
+<td valign="top">
+
+### The First Easter Morning
+
+SMF Works Faith Series, Book 10 · Ages 5–10 · Matthew 21, 26–28; Luke 22–24; John 20–21  
+
+*He is with you always.*
+
+~45 minutes · 55 pages · 9 chapters · 7,819 words  
+**Download:** [PDF](books/the-first-easter-morning/the-first-easter-morning.pdf) · [EPUB](books/the-first-easter-morning/the-first-easter-morning.epub) · [Markdown](books/the-first-easter-morning/the-first-easter-morning.md)
+
+<details>
+<summary>Details &amp; synopsis</summary>
+
+Retold by Michael Gannotti  
+Published by SMF Works  
+First edition, December 2026
+
+An illustrated Christian Bible storybook for ages 5–10, and the joyful capstone of the series. Palm Sunday, the Last Supper, the quiet Saturday, the stone rolled away at dawn, Mary hearing her name, breakfast with Jesus on the shore of Galilee, and His forever promise: “I am with you always.” Every story in the series leads to Jesus, the risen Son of God. Includes illustrations, family discussion questions, and a closing prayer.
+
+**Disclaimer:** A free gift to the community from SMF Works. Not for sale. Retold from Scripture for young readers.
 
 </details>
 
