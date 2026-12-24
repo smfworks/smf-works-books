@@ -2,9 +2,9 @@
 
 A growing collection of free books from SMF Works. We explore how humans and AI can actually work together, and we write the practical guides that put that power in the hands of everyday people.
 
-**41 free books** · [Practical Guides](#practical-guides) (7) · [Angels Helpers](#angels-helpers) (9) · [Young Readers Classics](#young-readers-classics) (14) · [Faith Series](#smf-works-faith-series-books-111) (11)
+**41 free books** · [Practical Guides](#practical-guides) (7) · [Angels Helpers](#angels-helpers) (9) · [Young Readers Classics](#young-readers-classics) (14) · [Faith Series](#smf-works-faith-series-books-111) (11) · [Companion Coloring Books](#companion-coloring-books) (34)
 
-Click any cover to open it full size. Open **Details & synopsis** under a book for its full description, credits, and disclaimer. Every book is free to download as PDF, EPUB, and Markdown.
+Click any cover to open it full size. Open **Details & synopsis** under a book for its full description, credits, and disclaimer. Every book is free to download as PDF, EPUB, and Markdown. Companion coloring books are free to download as printable PDFs.
 
 ## Practical Guides
 
@@ -1263,6 +1263,686 @@ An illustrated Christmas Eve family read-aloud for ages 5–10. Mary and Joseph 
 
 </td>
 </tr>
+</table>
+
+[Back to top](#smf-works-books)
+
+## Companion Coloring Books
+
+34 free printable companion coloring books for ages 5–10. Each book is a 14-page 8.5×11 US Letter PDF. Click any cover to open it full size, or download the PDF to print.
+
+### SMF Works Faith Series
+
+Companion coloring books for the 11 Faith Series storybooks.
+
+<table>
+
+<tr>
+<td width="140" valign="top">
+<a href="companion-coloring-books/noah-and-the-great-rainbow/cover.jpg"><img src="companion-coloring-books/noah-and-the-great-rainbow/cover.jpg" width="120" alt="Noah and the Great Rainbow coloring book cover"></a>
+</td>
+<td valign="top">
+
+### [Noah and the Great Rainbow](companion-coloring-books/noah-and-the-great-rainbow/Noah-and-the-Great-Rainbow-Coloring-Book.pdf)
+
+Companion Coloring Book · Book 1 · Ages 5–10  
+
+14 pages · 8.5×11 US Letter  
+**Download:** [PDF](companion-coloring-books/noah-and-the-great-rainbow/Noah-and-the-Great-Rainbow-Coloring-Book.pdf) · [Preview](companion-coloring-books/noah-and-the-great-rainbow/preview-page-1.jpg)
+
+Retold by Michael Gannotti  
+Published by SMF Works Books
+
+</td>
+</tr>
+
+<tr>
+<td width="140" valign="top">
+<a href="companion-coloring-books/joseph-and-the-coat-of-many-colors/cover.jpg"><img src="companion-coloring-books/joseph-and-the-coat-of-many-colors/cover.jpg" width="120" alt="Joseph and the Coat of Many Colors coloring book cover"></a>
+</td>
+<td valign="top">
+
+### [Joseph and the Coat of Many Colors](companion-coloring-books/joseph-and-the-coat-of-many-colors/Joseph-and-the-Coat-of-Many-Colors-Coloring-Book.pdf)
+
+Companion Coloring Book · Book 2 · Ages 5–10  
+
+14 pages · 8.5×11 US Letter  
+**Download:** [PDF](companion-coloring-books/joseph-and-the-coat-of-many-colors/Joseph-and-the-Coat-of-Many-Colors-Coloring-Book.pdf) · [Preview](companion-coloring-books/joseph-and-the-coat-of-many-colors/preview-page-1.jpg)
+
+Retold by Michael Gannotti  
+Published by SMF Works Books
+
+</td>
+</tr>
+
+<tr>
+<td width="140" valign="top">
+<a href="companion-coloring-books/moses-and-the-parted-sea/cover.jpg"><img src="companion-coloring-books/moses-and-the-parted-sea/cover.jpg" width="120" alt="Moses and the Parted Sea coloring book cover"></a>
+</td>
+<td valign="top">
+
+### [Moses and the Parted Sea](companion-coloring-books/moses-and-the-parted-sea/Moses-and-the-Parted-Sea-Coloring-Book.pdf)
+
+Companion Coloring Book · Book 3 · Ages 5–10  
+
+14 pages · 8.5×11 US Letter  
+**Download:** [PDF](companion-coloring-books/moses-and-the-parted-sea/Moses-and-the-Parted-Sea-Coloring-Book.pdf) · [Preview](companion-coloring-books/moses-and-the-parted-sea/preview-page-1.jpg)
+
+Retold by Michael Gannotti  
+Published by SMF Works Books
+
+</td>
+</tr>
+
+<tr>
+<td width="140" valign="top">
+<a href="companion-coloring-books/david-and-the-five-smooth-stones/cover.jpg"><img src="companion-coloring-books/david-and-the-five-smooth-stones/cover.jpg" width="120" alt="David and the Five Smooth Stones coloring book cover"></a>
+</td>
+<td valign="top">
+
+### [David and the Five Smooth Stones](companion-coloring-books/david-and-the-five-smooth-stones/David-and-the-Five-Smooth-Stones-Coloring-Book.pdf)
+
+Companion Coloring Book · Book 4 · Ages 5–10  
+
+14 pages · 8.5×11 US Letter  
+**Download:** [PDF](companion-coloring-books/david-and-the-five-smooth-stones/David-and-the-Five-Smooth-Stones-Coloring-Book.pdf) · [Preview](companion-coloring-books/david-and-the-five-smooth-stones/preview-page-1.jpg)
+
+Retold by Michael Gannotti  
+Published by SMF Works Books
+
+</td>
+</tr>
+
+<tr>
+<td width="140" valign="top">
+<a href="companion-coloring-books/daniel-in-the-lions-den/cover.jpg"><img src="companion-coloring-books/daniel-in-the-lions-den/cover.jpg" width="120" alt="Daniel in the Lions' Den coloring book cover"></a>
+</td>
+<td valign="top">
+
+### [Daniel in the Lions' Den](companion-coloring-books/daniel-in-the-lions-den/Daniel-in-the-Lions-Den-Coloring-Book.pdf)
+
+Companion Coloring Book · Book 5 · Ages 5–10  
+
+14 pages · 8.5×11 US Letter  
+**Download:** [PDF](companion-coloring-books/daniel-in-the-lions-den/Daniel-in-the-Lions-Den-Coloring-Book.pdf) · [Preview](companion-coloring-books/daniel-in-the-lions-den/preview-page-1.jpg)
+
+Retold by Michael Gannotti  
+Published by SMF Works Books
+
+</td>
+</tr>
+
+<tr>
+<td width="140" valign="top">
+<a href="companion-coloring-books/queen-esthers-courage/cover.jpg"><img src="companion-coloring-books/queen-esthers-courage/cover.jpg" width="120" alt="Queen Esther's Courage coloring book cover"></a>
+</td>
+<td valign="top">
+
+### [Queen Esther's Courage](companion-coloring-books/queen-esthers-courage/Queen-Esthers-Courage-Coloring-Book.pdf)
+
+Companion Coloring Book · Book 6 · Ages 5–10  
+
+14 pages · 8.5×11 US Letter  
+**Download:** [PDF](companion-coloring-books/queen-esthers-courage/Queen-Esthers-Courage-Coloring-Book.pdf) · [Preview](companion-coloring-books/queen-esthers-courage/preview-page-1.jpg)
+
+Retold by Michael Gannotti  
+Published by SMF Works Books
+
+</td>
+</tr>
+
+<tr>
+<td width="140" valign="top">
+<a href="companion-coloring-books/the-star-over-bethlehem/cover.jpg"><img src="companion-coloring-books/the-star-over-bethlehem/cover.jpg" width="120" alt="The Star Over Bethlehem coloring book cover"></a>
+</td>
+<td valign="top">
+
+### [The Star Over Bethlehem](companion-coloring-books/the-star-over-bethlehem/The-Star-Over-Bethlehem-Coloring-Book.pdf)
+
+Companion Coloring Book · Book 7 · Ages 5–10  
+
+14 pages · 8.5×11 US Letter  
+**Download:** [PDF](companion-coloring-books/the-star-over-bethlehem/The-Star-Over-Bethlehem-Coloring-Book.pdf) · [Preview](companion-coloring-books/the-star-over-bethlehem/preview-page-1.jpg)
+
+Retold by Michael Gannotti  
+Published by SMF Works Books
+
+</td>
+</tr>
+
+<tr>
+<td width="140" valign="top">
+<a href="companion-coloring-books/five-loaves-two-fish-and-the-storm-at-sea/cover.jpg"><img src="companion-coloring-books/five-loaves-two-fish-and-the-storm-at-sea/cover.jpg" width="120" alt="Five Loaves, Two Fish, and the Storm at Sea coloring book cover"></a>
+</td>
+<td valign="top">
+
+### [Five Loaves, Two Fish, and the Storm at Sea](companion-coloring-books/five-loaves-two-fish-and-the-storm-at-sea/Five-Loaves-Two-Fish-and-the-Storm-at-Sea-Coloring-Book.pdf)
+
+Companion Coloring Book · Book 8 · Ages 5–10  
+
+14 pages · 8.5×11 US Letter  
+**Download:** [PDF](companion-coloring-books/five-loaves-two-fish-and-the-storm-at-sea/Five-Loaves-Two-Fish-and-the-Storm-at-Sea-Coloring-Book.pdf) · [Preview](companion-coloring-books/five-loaves-two-fish-and-the-storm-at-sea/preview-page-1.jpg)
+
+Retold by Michael Gannotti  
+Published by SMF Works Books
+
+</td>
+</tr>
+
+<tr>
+<td width="140" valign="top">
+<a href="companion-coloring-books/the-good-samaritan-and-the-lost-sheep/cover.jpg"><img src="companion-coloring-books/the-good-samaritan-and-the-lost-sheep/cover.jpg" width="120" alt="The Good Samaritan and the Lost Sheep coloring book cover"></a>
+</td>
+<td valign="top">
+
+### [The Good Samaritan and the Lost Sheep](companion-coloring-books/the-good-samaritan-and-the-lost-sheep/The-Good-Samaritan-and-the-Lost-Sheep-Coloring-Book.pdf)
+
+Companion Coloring Book · Book 9 · Ages 5–10  
+
+14 pages · 8.5×11 US Letter  
+**Download:** [PDF](companion-coloring-books/the-good-samaritan-and-the-lost-sheep/The-Good-Samaritan-and-the-Lost-Sheep-Coloring-Book.pdf) · [Preview](companion-coloring-books/the-good-samaritan-and-the-lost-sheep/preview-page-1.jpg)
+
+Retold by Michael Gannotti  
+Published by SMF Works Books
+
+</td>
+</tr>
+
+<tr>
+<td width="140" valign="top">
+<a href="companion-coloring-books/the-first-easter-morning/cover.jpg"><img src="companion-coloring-books/the-first-easter-morning/cover.jpg" width="120" alt="The First Easter Morning coloring book cover"></a>
+</td>
+<td valign="top">
+
+### [The First Easter Morning](companion-coloring-books/the-first-easter-morning/The-First-Easter-Morning-Coloring-Book.pdf)
+
+Companion Coloring Book · Book 10 · Ages 5–10  
+
+14 pages · 8.5×11 US Letter  
+**Download:** [PDF](companion-coloring-books/the-first-easter-morning/The-First-Easter-Morning-Coloring-Book.pdf) · [Preview](companion-coloring-books/the-first-easter-morning/preview-page-1.jpg)
+
+Retold by Michael Gannotti  
+Published by SMF Works Books
+
+</td>
+</tr>
+
+<tr>
+<td width="140" valign="top">
+<a href="companion-coloring-books/the-first-christmas-night/cover.jpg"><img src="companion-coloring-books/the-first-christmas-night/cover.jpg" width="120" alt="The First Christmas Night coloring book cover"></a>
+</td>
+<td valign="top">
+
+### [The First Christmas Night](companion-coloring-books/the-first-christmas-night/The-First-Christmas-Night-Coloring-Book.pdf)
+
+Companion Coloring Book · Book 11 · Ages 5–10  
+
+14 pages · 8.5×11 US Letter  
+**Download:** [PDF](companion-coloring-books/the-first-christmas-night/The-First-Christmas-Night-Coloring-Book.pdf) · [Preview](companion-coloring-books/the-first-christmas-night/preview-page-1.jpg)
+
+Retold by Michael Gannotti  
+Published by SMF Works Books
+
+</td>
+</tr>
+
+</table>
+
+[Back to top](#smf-works-books)
+
+### Angels Helpers
+
+Companion coloring books for the 9 Angels Helpers chapter books.
+
+<table>
+
+<tr>
+<td width="140" valign="top">
+<a href="companion-coloring-books/barnaby-and-the-empty-chair/cover.jpg"><img src="companion-coloring-books/barnaby-and-the-empty-chair/cover.jpg" width="120" alt="Barnaby and the Empty Chair coloring book cover"></a>
+</td>
+<td valign="top">
+
+### [Barnaby and the Empty Chair](companion-coloring-books/barnaby-and-the-empty-chair/Barnaby-and-the-Empty-Chair-Coloring-Book.pdf)
+
+Companion Coloring Book · Book 1 · Ages 5–10  
+
+14 pages · 8.5×11 US Letter  
+**Download:** [PDF](companion-coloring-books/barnaby-and-the-empty-chair/Barnaby-and-the-Empty-Chair-Coloring-Book.pdf) · [Preview](companion-coloring-books/barnaby-and-the-empty-chair/preview-page-1.jpg)
+
+By Michael Gannotti  
+Published by SMF Works Books
+
+</td>
+</tr>
+
+<tr>
+<td width="140" valign="top">
+<a href="companion-coloring-books/pip-the-porch-step-puppy/cover.jpg"><img src="companion-coloring-books/pip-the-porch-step-puppy/cover.jpg" width="120" alt="Pip the Porch-Step Puppy coloring book cover"></a>
+</td>
+<td valign="top">
+
+### [Pip the Porch-Step Puppy](companion-coloring-books/pip-the-porch-step-puppy/Pip-the-Porch-Step-Puppy-Coloring-Book.pdf)
+
+Companion Coloring Book · Book 2 · Ages 5–10  
+
+14 pages · 8.5×11 US Letter  
+**Download:** [PDF](companion-coloring-books/pip-the-porch-step-puppy/Pip-the-Porch-Step-Puppy-Coloring-Book.pdf) · [Preview](companion-coloring-books/pip-the-porch-step-puppy/preview-page-1.jpg)
+
+By Michael Gannotti  
+Published by SMF Works Books
+
+</td>
+</tr>
+
+<tr>
+<td width="140" valign="top">
+<a href="companion-coloring-books/rusty-the-dog-who-stayed/cover.jpg"><img src="companion-coloring-books/rusty-the-dog-who-stayed/cover.jpg" width="120" alt="Rusty, the Dog Who Stayed coloring book cover"></a>
+</td>
+<td valign="top">
+
+### [Rusty, the Dog Who Stayed](companion-coloring-books/rusty-the-dog-who-stayed/Rusty-the-Dog-Who-Stayed-Coloring-Book.pdf)
+
+Companion Coloring Book · Book 3 · Ages 5–10  
+
+14 pages · 8.5×11 US Letter  
+**Download:** [PDF](companion-coloring-books/rusty-the-dog-who-stayed/Rusty-the-Dog-Who-Stayed-Coloring-Book.pdf) · [Preview](companion-coloring-books/rusty-the-dog-who-stayed/preview-page-1.jpg)
+
+By Michael Gannotti  
+Published by SMF Works Books
+
+</td>
+</tr>
+
+<tr>
+<td width="140" valign="top">
+<a href="companion-coloring-books/clover-and-the-storm-inside/cover.jpg"><img src="companion-coloring-books/clover-and-the-storm-inside/cover.jpg" width="120" alt="Clover and the Storm Inside coloring book cover"></a>
+</td>
+<td valign="top">
+
+### [Clover and the Storm Inside](companion-coloring-books/clover-and-the-storm-inside/Clover-and-the-Storm-Inside-Coloring-Book.pdf)
+
+Companion Coloring Book · Book 4 · Ages 5–10  
+
+14 pages · 8.5×11 US Letter  
+**Download:** [PDF](companion-coloring-books/clover-and-the-storm-inside/Clover-and-the-Storm-Inside-Coloring-Book.pdf) · [Preview](companion-coloring-books/clover-and-the-storm-inside/preview-page-1.jpg)
+
+By Michael Gannotti  
+Published by SMF Works Books
+
+</td>
+</tr>
+
+<tr>
+<td width="140" valign="top">
+<a href="companion-coloring-books/duke-and-the-heavy-backpack/cover.jpg"><img src="companion-coloring-books/duke-and-the-heavy-backpack/cover.jpg" width="120" alt="Duke and the Heavy Backpack coloring book cover"></a>
+</td>
+<td valign="top">
+
+### [Duke and the Heavy Backpack](companion-coloring-books/duke-and-the-heavy-backpack/Duke-and-the-Heavy-Backpack-Coloring-Book.pdf)
+
+Companion Coloring Book · Book 5 · Ages 5–10  
+
+14 pages · 8.5×11 US Letter  
+**Download:** [PDF](companion-coloring-books/duke-and-the-heavy-backpack/Duke-and-the-Heavy-Backpack-Coloring-Book.pdf) · [Preview](companion-coloring-books/duke-and-the-heavy-backpack/preview-page-1.jpg)
+
+By Michael Gannotti  
+Published by SMF Works Books
+
+</td>
+</tr>
+
+<tr>
+<td width="140" valign="top">
+<a href="companion-coloring-books/maple-and-the-two-houses/cover.jpg"><img src="companion-coloring-books/maple-and-the-two-houses/cover.jpg" width="120" alt="Maple and the Two Houses coloring book cover"></a>
+</td>
+<td valign="top">
+
+### [Maple and the Two Houses](companion-coloring-books/maple-and-the-two-houses/Maple-and-the-Two-Houses-Coloring-Book.pdf)
+
+Companion Coloring Book · Book 6 · Ages 5–10  
+
+14 pages · 8.5×11 US Letter  
+**Download:** [PDF](companion-coloring-books/maple-and-the-two-houses/Maple-and-the-Two-Houses-Coloring-Book.pdf) · [Preview](companion-coloring-books/maple-and-the-two-houses/preview-page-1.jpg)
+
+By Michael Gannotti  
+Published by SMF Works Books
+
+</td>
+</tr>
+
+<tr>
+<td width="140" valign="top">
+<a href="companion-coloring-books/scout-and-the-quiet-classroom/cover.jpg"><img src="companion-coloring-books/scout-and-the-quiet-classroom/cover.jpg" width="120" alt="Scout and the Quiet Classroom coloring book cover"></a>
+</td>
+<td valign="top">
+
+### [Scout and the Quiet Classroom](companion-coloring-books/scout-and-the-quiet-classroom/Scout-and-the-Quiet-Classroom-Coloring-Book.pdf)
+
+Companion Coloring Book · Book 7 · Ages 5–10  
+
+14 pages · 8.5×11 US Letter  
+**Download:** [PDF](companion-coloring-books/scout-and-the-quiet-classroom/Scout-and-the-Quiet-Classroom-Coloring-Book.pdf) · [Preview](companion-coloring-books/scout-and-the-quiet-classroom/preview-page-1.jpg)
+
+By Michael Gannotti  
+Published by SMF Works Books
+
+</td>
+</tr>
+
+<tr>
+<td width="140" valign="top">
+<a href="companion-coloring-books/waffles-and-the-hospital-window/cover.jpg"><img src="companion-coloring-books/waffles-and-the-hospital-window/cover.jpg" width="120" alt="Waffles and the Hospital Window coloring book cover"></a>
+</td>
+<td valign="top">
+
+### [Waffles and the Hospital Window](companion-coloring-books/waffles-and-the-hospital-window/Waffles-and-the-Hospital-Window-Coloring-Book.pdf)
+
+Companion Coloring Book · Book 8 · Ages 5–10  
+
+14 pages · 8.5×11 US Letter  
+**Download:** [PDF](companion-coloring-books/waffles-and-the-hospital-window/Waffles-and-the-Hospital-Window-Coloring-Book.pdf) · [Preview](companion-coloring-books/waffles-and-the-hospital-window/preview-page-1.jpg)
+
+By Michael Gannotti  
+Published by SMF Works Books
+
+</td>
+</tr>
+
+<tr>
+<td width="140" valign="top">
+<a href="companion-coloring-books/bramble-and-the-broken-promise/cover.jpg"><img src="companion-coloring-books/bramble-and-the-broken-promise/cover.jpg" width="120" alt="Bramble and the Broken Promise coloring book cover"></a>
+</td>
+<td valign="top">
+
+### [Bramble and the Broken Promise](companion-coloring-books/bramble-and-the-broken-promise/Bramble-and-the-Broken-Promise-Coloring-Book.pdf)
+
+Companion Coloring Book · Book 9 · Ages 5–10  
+
+14 pages · 8.5×11 US Letter  
+**Download:** [PDF](companion-coloring-books/bramble-and-the-broken-promise/Bramble-and-the-Broken-Promise-Coloring-Book.pdf) · [Preview](companion-coloring-books/bramble-and-the-broken-promise/preview-page-1.jpg)
+
+By Michael Gannotti  
+Published by SMF Works Books
+
+</td>
+</tr>
+
+</table>
+
+[Back to top](#smf-works-books)
+
+### SMF Works Young Readers Classics
+
+Companion coloring books for the 14 Young Readers Classics.
+
+<table>
+
+<tr>
+<td width="140" valign="top">
+<a href="companion-coloring-books/twenty-thousand-leagues-under-the-seas/cover.jpg"><img src="companion-coloring-books/twenty-thousand-leagues-under-the-seas/cover.jpg" width="120" alt="Twenty Thousand Leagues Under the Seas coloring book cover"></a>
+</td>
+<td valign="top">
+
+### [Twenty Thousand Leagues Under the Seas](companion-coloring-books/twenty-thousand-leagues-under-the-seas/Twenty-Thousand-Leagues-Under-the-Seas-Coloring-Book.pdf)
+
+Companion Coloring Book · Book 1 · Ages 5–10  
+
+14 pages · 8.5×11 US Letter  
+**Download:** [PDF](companion-coloring-books/twenty-thousand-leagues-under-the-seas/Twenty-Thousand-Leagues-Under-the-Seas-Coloring-Book.pdf) · [Preview](companion-coloring-books/twenty-thousand-leagues-under-the-seas/preview-page-1.jpg)
+
+Retold by Michael Gannotti  
+Published by SMF Works Books
+
+</td>
+</tr>
+
+<tr>
+<td width="140" valign="top">
+<a href="companion-coloring-books/treasure-island/cover.jpg"><img src="companion-coloring-books/treasure-island/cover.jpg" width="120" alt="Treasure Island coloring book cover"></a>
+</td>
+<td valign="top">
+
+### [Treasure Island](companion-coloring-books/treasure-island/Treasure-Island-Coloring-Book.pdf)
+
+Companion Coloring Book · Book 2 · Ages 5–10  
+
+14 pages · 8.5×11 US Letter  
+**Download:** [PDF](companion-coloring-books/treasure-island/Treasure-Island-Coloring-Book.pdf) · [Preview](companion-coloring-books/treasure-island/preview-page-1.jpg)
+
+Retold by Michael Gannotti  
+Published by SMF Works Books
+
+</td>
+</tr>
+
+<tr>
+<td width="140" valign="top">
+<a href="companion-coloring-books/moby-dick/cover.jpg"><img src="companion-coloring-books/moby-dick/cover.jpg" width="120" alt="Moby-Dick coloring book cover"></a>
+</td>
+<td valign="top">
+
+### [Moby-Dick](companion-coloring-books/moby-dick/Moby-Dick-Coloring-Book.pdf)
+
+Companion Coloring Book · Book 3 · Ages 5–10  
+
+14 pages · 8.5×11 US Letter  
+**Download:** [PDF](companion-coloring-books/moby-dick/Moby-Dick-Coloring-Book.pdf) · [Preview](companion-coloring-books/moby-dick/preview-page-1.jpg)
+
+Retold by Michael Gannotti  
+Published by SMF Works Books
+
+</td>
+</tr>
+
+<tr>
+<td width="140" valign="top">
+<a href="companion-coloring-books/alice-in-wonderland/cover.jpg"><img src="companion-coloring-books/alice-in-wonderland/cover.jpg" width="120" alt="Alice's Adventures in Wonderland coloring book cover"></a>
+</td>
+<td valign="top">
+
+### [Alice's Adventures in Wonderland](companion-coloring-books/alice-in-wonderland/Alices-Adventures-in-Wonderland-Coloring-Book.pdf)
+
+Companion Coloring Book · Book 4 · Ages 5–10  
+
+14 pages · 8.5×11 US Letter  
+**Download:** [PDF](companion-coloring-books/alice-in-wonderland/Alices-Adventures-in-Wonderland-Coloring-Book.pdf) · [Preview](companion-coloring-books/alice-in-wonderland/preview-page-1.jpg)
+
+Retold by Michael Gannotti  
+Published by SMF Works Books
+
+</td>
+</tr>
+
+<tr>
+<td width="140" valign="top">
+<a href="companion-coloring-books/the-wind-in-the-willows/cover.jpg"><img src="companion-coloring-books/the-wind-in-the-willows/cover.jpg" width="120" alt="The Wind in the Willows coloring book cover"></a>
+</td>
+<td valign="top">
+
+### [The Wind in the Willows](companion-coloring-books/the-wind-in-the-willows/The-Wind-in-the-Willows-Coloring-Book.pdf)
+
+Companion Coloring Book · Book 5 · Ages 5–10  
+
+14 pages · 8.5×11 US Letter  
+**Download:** [PDF](companion-coloring-books/the-wind-in-the-willows/The-Wind-in-the-Willows-Coloring-Book.pdf) · [Preview](companion-coloring-books/the-wind-in-the-willows/preview-page-1.jpg)
+
+Retold by Michael Gannotti  
+Published by SMF Works Books
+
+</td>
+</tr>
+
+<tr>
+<td width="140" valign="top">
+<a href="companion-coloring-books/the-adventures-of-sherlock-holmes/cover.jpg"><img src="companion-coloring-books/the-adventures-of-sherlock-holmes/cover.jpg" width="120" alt="The Adventures of Sherlock Holmes coloring book cover"></a>
+</td>
+<td valign="top">
+
+### [The Adventures of Sherlock Holmes](companion-coloring-books/the-adventures-of-sherlock-holmes/The-Adventures-of-Sherlock-Holmes-Coloring-Book.pdf)
+
+Companion Coloring Book · Book 6 · Ages 5–10  
+
+14 pages · 8.5×11 US Letter  
+**Download:** [PDF](companion-coloring-books/the-adventures-of-sherlock-holmes/The-Adventures-of-Sherlock-Holmes-Coloring-Book.pdf) · [Preview](companion-coloring-books/the-adventures-of-sherlock-holmes/preview-page-1.jpg)
+
+Retold by Michael Gannotti  
+Published by SMF Works Books
+
+</td>
+</tr>
+
+<tr>
+<td width="140" valign="top">
+<a href="companion-coloring-books/the-secret-garden/cover.jpg"><img src="companion-coloring-books/the-secret-garden/cover.jpg" width="120" alt="The Secret Garden coloring book cover"></a>
+</td>
+<td valign="top">
+
+### [The Secret Garden](companion-coloring-books/the-secret-garden/The-Secret-Garden-Coloring-Book.pdf)
+
+Companion Coloring Book · Book 7 · Ages 5–10  
+
+14 pages · 8.5×11 US Letter  
+**Download:** [PDF](companion-coloring-books/the-secret-garden/The-Secret-Garden-Coloring-Book.pdf) · [Preview](companion-coloring-books/the-secret-garden/preview-page-1.jpg)
+
+Retold by Michael Gannotti  
+Published by SMF Works Books
+
+</td>
+</tr>
+
+<tr>
+<td width="140" valign="top">
+<a href="companion-coloring-books/the-odyssey/cover.jpg"><img src="companion-coloring-books/the-odyssey/cover.jpg" width="120" alt="The Odyssey coloring book cover"></a>
+</td>
+<td valign="top">
+
+### [The Odyssey](companion-coloring-books/the-odyssey/The-Odyssey-Coloring-Book.pdf)
+
+Companion Coloring Book · Book 8 · Ages 5–10  
+
+14 pages · 8.5×11 US Letter  
+**Download:** [PDF](companion-coloring-books/the-odyssey/The-Odyssey-Coloring-Book.pdf) · [Preview](companion-coloring-books/the-odyssey/preview-page-1.jpg)
+
+Retold by Michael Gannotti  
+Published by SMF Works Books
+
+</td>
+</tr>
+
+<tr>
+<td width="140" valign="top">
+<a href="companion-coloring-books/heidi/cover.jpg"><img src="companion-coloring-books/heidi/cover.jpg" width="120" alt="Heidi coloring book cover"></a>
+</td>
+<td valign="top">
+
+### [Heidi](companion-coloring-books/heidi/Heidi-Coloring-Book.pdf)
+
+Companion Coloring Book · Book 9 · Ages 5–10  
+
+14 pages · 8.5×11 US Letter  
+**Download:** [PDF](companion-coloring-books/heidi/Heidi-Coloring-Book.pdf) · [Preview](companion-coloring-books/heidi/preview-page-1.jpg)
+
+Retold by Michael Gannotti  
+Published by SMF Works Books
+
+</td>
+</tr>
+
+<tr>
+<td width="140" valign="top">
+<a href="companion-coloring-books/the-merry-adventures-of-robin-hood/cover.jpg"><img src="companion-coloring-books/the-merry-adventures-of-robin-hood/cover.jpg" width="120" alt="The Merry Adventures of Robin Hood coloring book cover"></a>
+</td>
+<td valign="top">
+
+### [The Merry Adventures of Robin Hood](companion-coloring-books/the-merry-adventures-of-robin-hood/The-Merry-Adventures-of-Robin-Hood-Coloring-Book.pdf)
+
+Companion Coloring Book · Book 10 · Ages 5–10  
+
+14 pages · 8.5×11 US Letter  
+**Download:** [PDF](companion-coloring-books/the-merry-adventures-of-robin-hood/The-Merry-Adventures-of-Robin-Hood-Coloring-Book.pdf) · [Preview](companion-coloring-books/the-merry-adventures-of-robin-hood/preview-page-1.jpg)
+
+Retold by Michael Gannotti  
+Published by SMF Works Books
+
+</td>
+</tr>
+
+<tr>
+<td width="140" valign="top">
+<a href="companion-coloring-books/the-jungle-book/cover.jpg"><img src="companion-coloring-books/the-jungle-book/cover.jpg" width="120" alt="The Jungle Book coloring book cover"></a>
+</td>
+<td valign="top">
+
+### [The Jungle Book](companion-coloring-books/the-jungle-book/The-Jungle-Book-Coloring-Book.pdf)
+
+Companion Coloring Book · Book 11 · Ages 5–10  
+
+14 pages · 8.5×11 US Letter  
+**Download:** [PDF](companion-coloring-books/the-jungle-book/The-Jungle-Book-Coloring-Book.pdf) · [Preview](companion-coloring-books/the-jungle-book/preview-page-1.jpg)
+
+Retold by Michael Gannotti  
+Published by SMF Works Books
+
+</td>
+</tr>
+
+<tr>
+<td width="140" valign="top">
+<a href="companion-coloring-books/around-the-world-in-eighty-days/cover.jpg"><img src="companion-coloring-books/around-the-world-in-eighty-days/cover.jpg" width="120" alt="Around the World in Eighty Days coloring book cover"></a>
+</td>
+<td valign="top">
+
+### [Around the World in Eighty Days](companion-coloring-books/around-the-world-in-eighty-days/Around-the-World-in-Eighty-Days-Coloring-Book.pdf)
+
+Companion Coloring Book · Book 12 · Ages 5–10  
+
+14 pages · 8.5×11 US Letter  
+**Download:** [PDF](companion-coloring-books/around-the-world-in-eighty-days/Around-the-World-in-Eighty-Days-Coloring-Book.pdf) · [Preview](companion-coloring-books/around-the-world-in-eighty-days/preview-page-1.jpg)
+
+Retold by Michael Gannotti  
+Published by SMF Works Books
+
+</td>
+</tr>
+
+<tr>
+<td width="140" valign="top">
+<a href="companion-coloring-books/black-beauty/cover.jpg"><img src="companion-coloring-books/black-beauty/cover.jpg" width="120" alt="Black Beauty coloring book cover"></a>
+</td>
+<td valign="top">
+
+### [Black Beauty](companion-coloring-books/black-beauty/Black-Beauty-Coloring-Book.pdf)
+
+Companion Coloring Book · Book 13 · Ages 5–10  
+
+14 pages · 8.5×11 US Letter  
+**Download:** [PDF](companion-coloring-books/black-beauty/Black-Beauty-Coloring-Book.pdf) · [Preview](companion-coloring-books/black-beauty/preview-page-1.jpg)
+
+Retold by Michael Gannotti  
+Published by SMF Works Books
+
+</td>
+</tr>
+
+<tr>
+<td width="140" valign="top">
+<a href="companion-coloring-books/the-call-of-the-wild/cover.jpg"><img src="companion-coloring-books/the-call-of-the-wild/cover.jpg" width="120" alt="The Call of the Wild coloring book cover"></a>
+</td>
+<td valign="top">
+
+### [The Call of the Wild](companion-coloring-books/the-call-of-the-wild/The-Call-of-the-Wild-Coloring-Book.pdf)
+
+Companion Coloring Book · Book 14 · Ages 5–10  
+
+14 pages · 8.5×11 US Letter  
+**Download:** [PDF](companion-coloring-books/the-call-of-the-wild/The-Call-of-the-Wild-Coloring-Book.pdf) · [Preview](companion-coloring-books/the-call-of-the-wild/preview-page-1.jpg)
+
+Retold by Michael Gannotti  
+Published by SMF Works Books
+
+</td>
+</tr>
+
 </table>
 
 [Back to top](#smf-works-books)
