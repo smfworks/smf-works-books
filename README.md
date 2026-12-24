@@ -2,7 +2,7 @@
 
 A growing collection of free books from SMF Works. We explore how humans and AI can actually work together, and we write the practical guides that put that power in the hands of everyday people.
 
-**22 free books** · [Practical Guides](#practical-guides) (7) · [Angels Helpers](#angels-helpers) (5) · [Young Readers Classics](#young-readers-classics) (10)
+**30 free books** · [Practical Guides](#practical-guides) (7) · [Angels Helpers](#angels-helpers) (9) · [Young Readers Classics](#young-readers-classics) (14)
 
 Click any cover to open it full size. Open **Details & synopsis** under a book for its full description, credits, and disclaimer. Every book is free to download as PDF, EPUB, and Markdown.
 
@@ -376,6 +376,126 @@ An illustrated children's chapter book for ages 5–10. Commissioned by Angel Ce
 
 </td>
 </tr>
+<tr>
+<td width="140" valign="top">
+<a href="books/maple-and-the-two-houses/cover.jpg"><img src="books/maple-and-the-two-houses/cover.jpg" width="120" alt="Maple and the Two Houses cover"></a>
+</td>
+<td valign="top">
+
+### Maple and the Two Houses
+
+Angels Helpers, Book 6 · Ages 5–10  
+
+*Love doesn't split in half just because bedrooms do.*
+
+~45 minutes · 55 pages · 8,019 words  
+**Download:** [PDF](books/maple-and-the-two-houses/maple-and-the-two-houses.pdf) · [EPUB](books/maple-and-the-two-houses/maple-and-the-two-houses.epub) · [Markdown](books/maple-and-the-two-houses/maple-and-the-two-houses.md)
+
+<details>
+<summary>Details &amp; synopsis</summary>
+
+By Michael Gannotti  
+Published by SMF Works  
+First edition, December 2026
+
+An illustrated children's chapter book for ages 5–10. When Angel Willow gives a warm-hearted cocker spaniel named Maple a special commission, Maple becomes the bridge between eight-year-old Owen's two homes after his parents begin living apart. Over nine warm, read-aloud chapters—with Willow checking in along the way—Maple helps Owen discover that loving both houses does not cut a child's heart in half. Includes watercolor-and-ink illustrations and a "For Grown-Ups and Young Readers" discussion guide.
+
+**Disclaimer:** A free gift to the community from SMF Works. Not for sale.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="140" valign="top">
+<a href="books/scout-and-the-quiet-classroom/cover.jpg"><img src="books/scout-and-the-quiet-classroom/cover.jpg" width="120" alt="Scout and the Quiet Classroom cover"></a>
+</td>
+<td valign="top">
+
+### Scout and the Quiet Classroom
+
+Angels Helpers, Book 7 · Ages 5–10  
+
+*A quiet voice can still fill a room.*
+
+~45 minutes · 58 pages · 8,353 words  
+**Download:** [PDF](books/scout-and-the-quiet-classroom/scout-and-the-quiet-classroom.pdf) · [EPUB](books/scout-and-the-quiet-classroom/scout-and-the-quiet-classroom.epub) · [Markdown](books/scout-and-the-quiet-classroom/scout-and-the-quiet-classroom.md)
+
+<details>
+<summary>Details &amp; synopsis</summary>
+
+By Michael Gannotti  
+Published by SMF Works  
+First edition, December 2026
+
+An illustrated children's chapter book for ages 5–10. Angel Finch commissions a bright-eyed border terrier named Scout to stay close to seven-year-old Nora, who loves tiger beetles and bird notebooks but feels too small to speak in a noisy classroom. Across nine illustrated read-aloud chapters and Finch's check-ins, Scout helps Nora find her footing and discover that her own voice is big enough to belong. Includes watercolor-and-ink illustrations and a "For Grown-Ups and Young Readers" discussion guide.
+
+**Disclaimer:** A free gift to the community from SMF Works. Not for sale.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="140" valign="top">
+<a href="books/waffles-and-the-hospital-window/cover.jpg"><img src="books/waffles-and-the-hospital-window/cover.jpg" width="120" alt="Waffles and the Hospital Window cover"></a>
+</td>
+<td valign="top">
+
+### Waffles and the Hospital Window
+
+Angels Helpers, Book 8 · Ages 5–10  
+
+*Hope is the star on the window.*
+
+~45 minutes · 54 pages · 7,815 words  
+**Download:** [PDF](books/waffles-and-the-hospital-window/waffles-and-the-hospital-window.pdf) · [EPUB](books/waffles-and-the-hospital-window/waffles-and-the-hospital-window.epub) · [Markdown](books/waffles-and-the-hospital-window/waffles-and-the-hospital-window.md)
+
+<details>
+<summary>Details &amp; synopsis</summary>
+
+By Michael Gannotti  
+Published by SMF Works  
+First edition, December 2026
+
+An illustrated children's chapter book for ages 5–10. Angel Lark gives a slow, goofy basset hound named Waffles a commission at Meadowbrook Children's Hospital: sit beside nine-year-old Clara through the long afternoons of a broken-leg recovery. Across nine illustrated read-aloud chapters and Lark's check-ins, Waffles brings laughter, patience, and quiet hope to the slowest hours. Includes watercolor-and-ink illustrations and a "For Grown-Ups and Young Readers" discussion guide.
+
+**Disclaimer:** A free gift to the community from SMF Works. Not for sale.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="140" valign="top">
+<a href="books/bramble-and-the-broken-promise/cover.jpg"><img src="books/bramble-and-the-broken-promise/cover.jpg" width="120" alt="Bramble and the Broken Promise cover"></a>
+</td>
+<td valign="top">
+
+### Bramble and the Broken Promise
+
+Angels Helpers, Book 9 · Ages 5–10  
+
+*Saying sorry opens the gate.*
+
+~45 minutes · 56 pages · 8,795 words  
+**Download:** [PDF](books/bramble-and-the-broken-promise/bramble-and-the-broken-promise.pdf) · [EPUB](books/bramble-and-the-broken-promise/bramble-and-the-broken-promise.epub) · [Markdown](books/bramble-and-the-broken-promise/bramble-and-the-broken-promise.md)
+
+<details>
+<summary>Details &amp; synopsis</summary>
+
+By Michael Gannotti  
+Published by SMF Works  
+First edition, December 2026
+
+An illustrated children's chapter book for ages 5–10. After ten-year-old Eli breaks a promise to his closest friend and hides from the hurt, Angel Rowan commissions the family's steady Old English sheepdog, Bramble, to stay near without rushing him. Across nine illustrated read-aloud chapters and Rowan's check-ins, Bramble helps Eli tell the whole truth and do the slow work of rebuilding trust. Includes watercolor-and-ink illustrations and a "For Grown-Ups and Young Readers" discussion guide.
+
+**Disclaimer:** A free gift to the community from SMF Works. Not for sale.
+
+</details>
+
+</td>
+</tr>
 </table>
 
 [Back to top](#smf-works-books)
@@ -678,6 +798,126 @@ First edition, December 2026
 An illustrated 7×9 adaptation for ages 5–10. Robin of Locksley takes to Sherwood Forest, meets Little John on a narrow bridge, and gathers a band of Merry Men who outwit the Sheriff of Nottingham with sport, songs, and kindness. Across twelve read-aloud chapters the retelling keeps Pyle's most beloved adventures, from the Golden Arrow to King Richard's pardon, with the darker episodes left for later. Adapted from Howard Pyle's 1883 novel, using the text published by Project Gutenberg (eBook #964). Includes illustrations and a "For Grown-Ups and Young Readers" discussion guide.
 
 **Disclaimer:** A free gift to the community from SMF Works. Not for sale. Adapted from Howard Pyle's public-domain novel. The retelling text, illustrations, and discussion guide are new for this edition.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="140" valign="top">
+<a href="books/the-jungle-book/cover.jpg"><img src="books/the-jungle-book/cover.jpg" width="120" alt="The Jungle Book cover"></a>
+</td>
+<td valign="top">
+
+### The Jungle Book
+
+SMF Works Young Readers Classics, Book 11 · Ages 5–10  
+
+*We be of one blood, ye and I.*
+
+91 pages · 12 chapters · 13,115 words · Jungle Adventure & Animal Friendship  
+**Download:** [PDF](books/the-jungle-book/the-jungle-book.pdf) · [EPUB](books/the-jungle-book/the-jungle-book.epub) · [Markdown](books/the-jungle-book/the-jungle-book.md)
+
+<details>
+<summary>Details &amp; synopsis</summary>
+
+Retold by Michael Gannotti  
+Published by SMF Works  
+First edition, December 2026
+
+An illustrated 7×9 adaptation for ages 5–10. Baby Mowgli walks into a wolf cave in the Seeonee hills, learns the Law of the Jungle from Baloo and Bagheera, and faces Shere Khan with the help of Kaa, Akela, and a thundering buffalo herd. Across twelve read-aloud chapters the retelling weaves Mowgli's complete jungle journey together with Kipling's companion tale of Rikki-Tikki-Tavi. Adapted from Rudyard Kipling's 1894 classic, using the text published by Project Gutenberg (eBook #236). Includes illustrations and a "For Grown-Ups and Young Readers" discussion guide.
+
+**Disclaimer:** A free gift to the community from SMF Works. Not for sale. Adapted from Rudyard Kipling's public-domain classic. The retelling text, illustrations, and discussion guide are new for this edition.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="140" valign="top">
+<a href="books/around-the-world-in-eighty-days/cover.jpg"><img src="books/around-the-world-in-eighty-days/cover.jpg" width="120" alt="Around the World in Eighty Days cover"></a>
+</td>
+<td valign="top">
+
+### Around the World in Eighty Days
+
+SMF Works Young Readers Classics, Book 12 · Ages 5–10  
+
+*Helping someone in need is worth more than a perfect clock.*
+
+94 pages · 12 chapters · 13,580 words · Globe-Trotting Adventure  
+**Download:** [PDF](books/around-the-world-in-eighty-days/around-the-world-in-eighty-days.pdf) · [EPUB](books/around-the-world-in-eighty-days/around-the-world-in-eighty-days.epub) · [Markdown](books/around-the-world-in-eighty-days/around-the-world-in-eighty-days.md)
+
+<details>
+<summary>Details &amp; synopsis</summary>
+
+Retold by Michael Gannotti  
+Published by SMF Works  
+First edition, December 2026
+
+An illustrated 7×9 adaptation for ages 5–10. Phileas Fogg wagers that he can circle the globe in eighty days and sets out from London with his new valet, Jean Passepartout. Across twelve read-aloud chapters they race by steamship, elephant, train, and sledge, rescue Princess Aouda, and learn that loyalty can matter more than a timetable. Adapted from Jules Verne's 1872 novel, using George Makepeace Towle's 1873 English translation published by Project Gutenberg (eBook #103). Includes illustrations and a "For Grown-Ups and Young Readers" discussion guide.
+
+**Disclaimer:** A free gift to the community from SMF Works. Not for sale. Adapted from Jules Verne's public-domain novel and George Makepeace Towle's public-domain translation. The retelling text, illustrations, and discussion guide are new for this edition.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="140" valign="top">
+<a href="books/black-beauty/cover.jpg"><img src="books/black-beauty/cover.jpg" width="120" alt="Black Beauty cover"></a>
+</td>
+<td valign="top">
+
+### Black Beauty
+
+SMF Works Young Readers Classics, Book 13 · Ages 5–10  
+
+*Kindness is the truest way to care.*
+
+84 pages · 12 chapters · 13,111 words · Classic Horse Story  
+**Download:** [PDF](books/black-beauty/black-beauty.pdf) · [EPUB](books/black-beauty/black-beauty.epub) · [Markdown](books/black-beauty/black-beauty.md)
+
+<details>
+<summary>Details &amp; synopsis</summary>
+
+Retold by Michael Gannotti  
+Published by SMF Works  
+First edition, December 2026
+
+An illustrated 7×9 adaptation for ages 5–10. Black Beauty tells his own story, from his mother's meadow and the happy stables of Birtwick Park, through hard lessons and honest work on the cobblestones of London, to a peaceful green meadow at last. Across twelve read-aloud chapters the retelling keeps Sewell's first-person voice and her plea for empathy toward animals. Adapted from Anna Sewell's 1877 novel, using the text published by Project Gutenberg (eBook #271). Includes illustrations and a "For Grown-Ups and Young Readers" discussion guide.
+
+**Disclaimer:** A free gift to the community from SMF Works. Not for sale. Adapted from Anna Sewell's public-domain novel. The retelling text, illustrations, and discussion guide are new for this edition.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="140" valign="top">
+<a href="books/the-call-of-the-wild/cover.jpg"><img src="books/the-call-of-the-wild/cover.jpg" width="120" alt="The Call of the Wild cover"></a>
+</td>
+<td valign="top">
+
+### The Call of the Wild
+
+SMF Works Young Readers Classics, Book 14 · Ages 5–10  
+
+*Loyalty can lead you home through the snow.*
+
+93 pages · 12 chapters · 13,461 words · Klondike Wilderness Adventure  
+**Download:** [PDF](books/the-call-of-the-wild/the-call-of-the-wild.pdf) · [EPUB](books/the-call-of-the-wild/the-call-of-the-wild.epub) · [Markdown](books/the-call-of-the-wild/the-call-of-the-wild.md)
+
+<details>
+<summary>Details &amp; synopsis</summary>
+
+Retold by Michael Gannotti  
+Published by SMF Works  
+First edition, December 2026
+
+An illustrated 7×9 adaptation for ages 5–10. Buck is taken from a sunlit California valley and carried north into the Klondike, where he learns snow, sled work, and the long trail to Dawson. Across twelve read-aloud chapters he earns the lead harness, finds a true friend in John Thornton, and hears the call of the northern woods, with the harshest frontier scenes gentled for young readers. Adapted from Jack London's 1903 novel, using the text published by Project Gutenberg (eBook #215). Includes illustrations and a "For Grown-Ups and Young Readers" discussion guide.
+
+**Disclaimer:** A free gift to the community from SMF Works. Not for sale. Adapted from Jack London's public-domain novel. The retelling text, illustrations, and discussion guide are new for this edition.
 
 </details>
 
